@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/app/components/navbar/navbar";
 import ScrollReveal from "@/app/components/scroll-reveal/scroll-reveal";
+import MethodologyInteractiveMap from "./methodology-interactive-map";
 
 
 
@@ -64,54 +65,6 @@ const methodologies = [
 ];
 
 const methodologyAccents = ["#147b4b", "#159497", "#ed1c24", "#d99b16", "#147b4b", "#159497", "#ed1c24", "#d99b16", "#147b4b"];
-const methodologyMapLabels = [
-  "Learning Through Real-Life Stories",
-  "Interactive Discussions",
-  "Decision-Making",
-  "Demonstrations",
-  "Role Plays",
-  "Hands-On Activities",
-  "Experiential Learning",
-  "Collaborative Learning",
-  "Feedback & Reflection",
-];
-
-const methodologyIcons = [
-  <><path d="M12 6.2C9.2 4.5 6.1 4.4 3.5 5.7v12.6c2.6-1.3 5.7-1.2 8.5.5 2.8-1.7 5.9-1.8 8.5-.5V5.7c-2.6-1.3-5.7-1.2-8.5.5Z" /><path d="M12 6.2v12.6M6.5 8.5c1.2-.3 2.3-.2 3.3.2M15.5 8.7c1-.4 2.1-.5 3.3-.2M6.5 11c1.2-.3 2.3-.2 3.3.2M15.5 11.2c1-.4 2.1-.5 3.3-.2" /></>,
-  <><path d="M4 5.5h10a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3H9l-4.5 3v-3.2A3 3 0 0 1 2 12.5v-4a3 3 0 0 1 2-3Z" /><path d="M17 9h2a3 3 0 0 1 3 3v3a3 3 0 0 1-2 2.8V20l-3-2" /><path d="M6 9h7M6 12h5" /></>,
-  <><path d="M8 17.5h8M9 20h6M8.4 14.5a7 7 0 1 1 7.2 0c-.8.5-1.3 1.2-1.5 2h-4.2c-.2-.8-.7-1.5-1.5-2Z" /><path d="M12 3v2M4.9 5.9l1.4 1.4M19.1 5.9l-1.4 1.4M4 12h2" /></>,
-  <><rect x="3" y="4" width="18" height="12" rx="1.5" /><path d="M8 21h8M12 16v5M6.5 8h7M6.5 11h4" /><circle cx="17.5" cy="9" r="1.5" /><path d="M15.5 14c.5-1.2 1.2-1.8 2-1.8s1.5.6 2 1.8" /></>,
-  <><path d="M3.5 6 11 4v8c0 4-2.1 6.5-4 6.5S3 16 3 12V6ZM13 5l8 2v6c0 3.5-2.2 6-4 6s-4-2.5-4-6V5Z" /><path d="m5.5 10 1.2.8M9 10.8l1.2-.8M6 14c1 .8 2 .8 3 0m5.5-2.8 1.2-.8m2.3.8 1.2.8m-4 2c1 .8 2 .8 3 0" /></>,
-  <><path d="M6.5 9h11a4.5 4.5 0 0 1 4.3 5.8l-.6 2a2.5 2.5 0 0 1-4.1 1.1l-2-1.8H9l-2 1.8a2.5 2.5 0 0 1-4.1-1.1l-.6-2A4.5 4.5 0 0 1 6.5 9Z" /><path d="M7 12v4M5 14h4M16.5 12.5h.1M19 15h.1" /></>,
-  <><path d="m3 19 5.5-8 3.2 4 3.3-6 6 10H3Z" /><path d="M15 5V2l5 1.5-5 1.5ZM15 5v4" /></>,
-  <><circle cx="12" cy="7" r="3" /><circle cx="5" cy="9" r="2.2" /><circle cx="19" cy="9" r="2.2" /><path d="M6 20v-2a6 6 0 0 1 12 0v2H6ZM1.8 19v-1.2a3.2 3.2 0 0 1 3.1-3.2M22.2 19v-1.2a3.2 3.2 0 0 0-3.1-3.2" /></>,
-  <><path d="M4 5.5h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-5 3v-3H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z" /><path d="m12 8 1.2 2.4 2.6.4-1.9 1.8.5 2.6-2.4-1.2-2.4 1.2.5-2.6-1.9-1.8 2.6-.4L12 8Z" /></>,
-];
-
-function MethodologyIcon({ index }: { index: number }) {
-  return <svg aria-hidden="true" className="h-9 w-9 stroke-current sm:h-10 sm:w-10" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" viewBox="0 0 24 24">{methodologyIcons[index]}</svg>;
-}
-
-function MethodologyMapNode({ index, lower = false }: { index: number; lower?: boolean }) {
-  const accent = methodologyAccents[index];
-
-  return (
-    <li className="group relative z-[1] grid list-none grid-cols-[3.5rem_minmax(0,1fr)] items-start gap-x-3 sm:gap-x-4 xl:flex xl:h-full xl:flex-col xl:items-center xl:px-2 xl:text-center">
-      <div aria-hidden="true" className="relative z-10 col-start-1 flex h-12 w-12 items-center justify-center rounded-full border-y-2 border-[#34495c] bg-transparent shadow-[0_7px_18px_rgba(16,43,80,0.17)] transition duration-300 group-hover:-translate-y-1 group-hover:scale-105 group-hover:shadow-[0_14px_24px_rgba(16,43,80,0.25)] xl:h-[6.5rem] xl:w-[6.5rem]">
-        {lower && <span className="absolute -top-1.5 left-1/2 z-20 hidden h-3 w-3 -translate-x-1/2 rounded-full border-2 border-white shadow-sm xl:block" style={{ backgroundColor: accent }} />}
-        <span className="absolute -left-1.5 top-1/2 z-20 hidden h-3 w-3 -translate-y-1/2 rounded-full border-2 border-white shadow-sm xl:block" style={{ backgroundColor: accent }} />
-        <span className="absolute -right-1.5 top-1/2 z-20 hidden h-3 w-3 -translate-y-1/2 rounded-full border-2 border-white shadow-sm xl:block" style={{ backgroundColor: accent }} />
-        <span className="flex h-9 w-9 items-center justify-center rounded-full text-white shadow-[0_7px_15px_rgba(16,43,80,0.22)] xl:h-[5.1rem] xl:w-[5.1rem]" style={{ backgroundImage: `linear-gradient(145deg, color-mix(in srgb, ${accent} 78%, white), color-mix(in srgb, ${accent} 55%, #102b50))` }}>
-          <MethodologyIcon index={index} />
-        </span>
-      </div>
-      <h3 className="col-start-2 mt-0.5 inline-flex min-h-12 min-w-0 items-center rounded-xl px-4 py-2.5 text-left text-sm font-extrabold leading-snug text-white shadow-[0_8px_18px_rgba(16,43,80,0.16)] transition duration-300 group-hover:-translate-y-1 group-hover:shadow-[0_14px_24px_rgba(16,43,80,0.24)] sm:text-base xl:mt-4 xl:min-h-[3.75rem] xl:w-full xl:max-w-[17rem] xl:justify-center xl:rounded-full xl:px-3 xl:text-center" style={{ backgroundImage: `linear-gradient(135deg, color-mix(in srgb, ${accent} 80%, #102b50), color-mix(in srgb, ${accent} 55%, #102b50))` }}>
-        {methodologyMapLabels[index]}
-      </h3>
-    </li>
-  );
-}
-
 const sectionHeading =
   "text-balance text-2xl font-extrabold tracking-tight text-[#102b50] sm:text-3xl";
 
@@ -141,7 +94,7 @@ function SectionContent() {
         </ScrollReveal>
         <ol className="learning-method-spine relative space-y-2 before:absolute before:bottom-5 before:left-[1.25rem] before:top-5 before:w-0.5 before:rounded-full before:bg-gradient-to-b before:from-[#147b4b] before:via-[#159497] before:to-[#ed1c24] sm:space-y-3 sm:before:left-[1.5rem]">
           {methodologies.map((methodology, index) => (
-            <li className="group relative grid list-none grid-cols-[3.25rem_minmax(0,1fr)] gap-x-3 border-b border-[#dce6e9] py-6 last:border-b-0 sm:grid-cols-[4rem_minmax(0,1fr)] sm:gap-x-5 sm:py-8 lg:grid-cols-[4rem_minmax(16rem,0.8fr)_minmax(0,1.2fr)]" key={methodology.title}>
+            <li id={`methodology-${index + 1}`} className="group relative grid list-none scroll-mt-28 rounded-2xl border-b border-[#dce6e9] py-6 transition-all duration-500 last:border-b-0 sm:scroll-mt-32 sm:py-8 grid-cols-[3.25rem_minmax(0,1fr)] gap-x-3 sm:grid-cols-[4rem_minmax(0,1fr)] sm:gap-x-5 lg:grid-cols-[4rem_minmax(16rem,0.8fr)_minmax(0,1.2fr)]" key={methodology.title}>
               <span aria-hidden="true" className="relative z-10 col-start-1 mt-0.5 flex h-10 w-10 items-center justify-center rounded-full border-[3px] border-white bg-white text-sm font-extrabold text-[#102b50] shadow-[0_5px_16px_rgba(16,43,80,0.16)] ring-2 ring-[color:var(--methodology-accent)]/30 transition duration-300 group-hover:-translate-y-1 group-hover:scale-105 group-hover:shadow-[0_12px_22px_rgba(16,43,80,0.22)] sm:ml-1 sm:h-12 sm:w-12 sm:text-base" style={{ color: methodologyAccents[index], "--methodology-accent": methodologyAccents[index] } as React.CSSProperties}>
                 {String(index + 1).padStart(2, "0")}
               </span>
@@ -154,30 +107,7 @@ function SectionContent() {
         </ol>
       </section>
 
-      <section aria-label="Visual overview of the ProblemEx learning methodologies" className="relative left-1/2 my-2 w-[min(calc(100vw_-_2rem),110rem)] max-w-[110rem] -translate-x-1/2 py-4 sm:py-7 xl:py-0">
-        <div className="relative">
-          <svg aria-hidden="true" className="learning-method-connector pointer-events-none absolute inset-0 z-0 hidden h-full w-full overflow-visible xl:block" preserveAspectRatio="none" viewBox="0 0 1000 480">
-            <g fill="none" stroke="#d7e1e7" strokeLinecap="round" strokeLinejoin="round" strokeWidth="7">
-              <path d="M100 52 H900 M224 52 C234 52 234 68 234 94 V244 C234 269 224 286 200 288 M408 52 C418 52 418 68 418 94 V244 C418 269 408 286 400 288 M592 52 C602 52 602 68 602 94 V244 C602 269 592 286 600 288 M900 52 H960 C984 52 992 68 992 92 V230 C992 264 974 284 940 284 H800 V288 M200 340 H800" />
-            </g>
-            <g fill="none" stroke="#26394d" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" vectorEffect="non-scaling-stroke">
-              <path d="M100 52 H900 M224 52 C234 52 234 68 234 94 V244 C234 269 224 286 200 288 M408 52 C418 52 418 68 418 94 V244 C418 269 408 286 400 288 M592 52 C602 52 602 68 602 94 V244 C602 269 592 286 600 288 M900 52 H960 C984 52 992 68 992 92 V230 C992 264 974 284 940 284 H800 V288 M200 340 H800" />
-            </g>
-          </svg>
-
-          <ol className="relative grid list-none grid-cols-1 gap-x-5 gap-y-8 before:absolute before:bottom-8 before:left-6 before:top-8 before:w-0.5 before:rounded-full before:bg-gradient-to-b before:from-[#ed1c24] before:via-[#159497] before:to-[#159447] sm:grid-cols-2 sm:before:hidden xl:mx-auto xl:h-48 xl:w-[92%] xl:grid-cols-5 xl:gap-x-4 xl:before:hidden">
-            {methodologies.slice(0, 5).map((methodology, index) => (
-              <MethodologyMapNode index={index} key={methodology.title} />
-            ))}
-          </ol>
-
-          <ol className="relative mx-auto mt-8 grid w-full list-none grid-cols-1 gap-x-5 gap-y-8 before:absolute before:bottom-8 before:left-6 before:top-8 before:w-0.5 before:rounded-full before:bg-gradient-to-b before:from-[#159497] before:via-[#ed1c24] before:to-[#147b4b] sm:grid-cols-2 sm:before:hidden xl:mt-24 xl:h-48 xl:w-4/5 xl:grid-cols-4 xl:gap-x-4 xl:before:hidden" start={6}>
-            {methodologies.slice(5).map((methodology, index) => (
-              <MethodologyMapNode index={index + 5} key={methodology.title} lower />
-            ))}
-          </ol>
-        </div>
-      </section>
+      <MethodologyInteractiveMap />
 
       <ScrollReveal>
         <section className="relative isolate overflow-hidden rounded-[2rem] border-y border-[#dce8e8] bg-gradient-to-r from-[#eef5f7] via-white to-[#eef7f1] px-5 py-8 sm:px-8 sm:py-10 lg:px-12">

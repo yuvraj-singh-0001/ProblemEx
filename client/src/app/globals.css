@@ -4,6 +4,17 @@
   color-scheme: light;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+.methodology-target-active {
+  background-color: rgb(240 253 244 / 0.85) !important;
+  box-shadow: 0 0 0 2px rgb(20 123 75 / 0.45) !important;
+  border-radius: 1rem !important;
+  transition: all 0.35s ease-in-out !important;
+}
+
 body {
   background: #f7f9fc;
   color: #142c46;
