@@ -139,20 +139,20 @@ const whyProblemIntroduction = [
 
 
 export const metadata: Metadata = {
-  title: "Education and Real-Life Readiness",
-  description: "Explore why education can leave a gap in real-life readiness, including rote learning, limited practical application, changing priorities and experiential learning.",
+  title: "What Is the Problem? | ProblemEx",
+  description: "The problem isn't necessarily a lack of intelligence, education or knowledge. It is often the inability to translate what we know into what we need to do when confronted with real-life situations.",
   alternates: { canonical: "/problem" },
   openGraph: {
     siteName: "ProblemEx",
-    title: "Education and Real-Life Readiness | ProblemEx",
-    description: "Explore why education can leave a gap in real-life readiness, including rote learning, limited practical application, changing priorities and experiential learning.",
+    title: "What Is the Problem? | ProblemEx",
+    description: "The problem isn't necessarily a lack of intelligence, education or knowledge. It is often the inability to translate what we know into what we need to do when confronted with real-life situations.",
     type: "article",
     images: [{ url: "/problemEx.png", alt: "ProblemEx practical learning programme" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Education and Real-Life Readiness | ProblemEx",
-    description: "Explore why education can leave a gap in real-life readiness, including rote learning, limited practical application, changing priorities and experiential learning.",
+    title: "What Is the Problem? | ProblemEx",
+    description: "The problem isn't necessarily a lack of intelligence, education or knowledge. It is often the inability to translate what we know into what we need to do when confronted with real-life situations.",
     images: ["/problemEx.png"],
   },
 };
@@ -163,7 +163,7 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: siteUrl ? new URL("/", siteUrl).toString() : undefined },
-    { "@type": "ListItem", position: 2, name: "Education and Real-Life Readiness", item: siteUrl ? new URL("/problem", siteUrl).toString() : undefined },
+    { "@type": "ListItem", position: 2, name: "What Is the Problem?", item: siteUrl ? new URL("/problem", siteUrl).toString() : undefined },
   ],
 };
 

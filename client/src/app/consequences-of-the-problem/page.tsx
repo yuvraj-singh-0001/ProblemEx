@@ -95,20 +95,20 @@ const consequenceCardThemes = [
 
 
 export const metadata: Metadata = {
-  title: "Consequences of Poor Problem-Solving",
-  description: "Discover how gaps in situational knowledge and practical problem-solving can affect independence, decisions, relationships, career growth and opportunities.",
+  title: "The Consequences of the Problem | ProblemEx",
+  description: "What may appear to be a simple gap in knowledge or practical abilities can gradually become a serious impediment to growth, success, happiness and quality of life.",
   alternates: { canonical: "/consequences-of-the-problem" },
   openGraph: {
     siteName: "ProblemEx",
-    title: "Consequences of Poor Problem-Solving | ProblemEx",
-    description: "Discover how gaps in situational knowledge and practical problem-solving can affect independence, decisions, relationships, career growth and opportunities.",
+    title: "The Consequences of the Problem | ProblemEx",
+    description: "What may appear to be a simple gap in knowledge or practical abilities can gradually become a serious impediment to growth, success, happiness and quality of life.",
     type: "article",
     images: [{ url: "/problemEx.png", alt: "ProblemEx practical learning programme" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Consequences of Poor Problem-Solving | ProblemEx",
-    description: "Discover how gaps in situational knowledge and practical problem-solving can affect independence, decisions, relationships, career growth and opportunities.",
+    title: "The Consequences of the Problem | ProblemEx",
+    description: "What may appear to be a simple gap in knowledge or practical abilities can gradually become a serious impediment to growth, success, happiness and quality of life.",
     images: ["/problemEx.png"],
   },
 };
@@ -119,7 +119,7 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: siteUrl ? new URL("/", siteUrl).toString() : undefined },
-    { "@type": "ListItem", position: 2, name: "Consequences of Poor Problem-Solving", item: siteUrl ? new URL("/consequences-of-the-problem", siteUrl).toString() : undefined },
+    { "@type": "ListItem", position: 2, name: "The Consequences of the Problem", item: siteUrl ? new URL("/consequences-of-the-problem", siteUrl).toString() : undefined },
   ],
 };
 
@@ -139,10 +139,19 @@ export default function Page() {
               <div className="mx-auto mt-5 max-w-7xl space-y-5 text-left sm:mt-7 sm:space-y-6">
                 {consequencesIntroduction.map((paragraph) => (
                   <p
-                    className="text-pretty text-[17px] leading-7 text-slate-700 sm:text-[19px] sm:leading-8"
+                    className={paragraph.startsWith("The problem is not that life presents us with challenges")
+                      ? "rounded-2xl border-l-4 border-[#159447] bg-gradient-to-r from-emerald-50 via-white to-[#fff8e8] px-5 py-4 text-pretty text-lg font-extrabold leading-8 text-[#102b50] shadow-sm sm:px-7 sm:py-5 sm:text-xl sm:leading-9"
+                      : "text-pretty text-[17px] leading-7 text-slate-700 sm:text-[19px] sm:leading-8"}
                     key={paragraph}
                   >
-                    {paragraph}
+                    {paragraph.startsWith("Do not underestimate the consequences of this problem.") ? (
+                      <>
+                        <strong className="font-extrabold text-[#102b50]">
+                          Do not underestimate the consequences of this problem.
+                        </strong>
+                        {paragraph.slice("Do not underestimate the consequences of this problem.".length)}
+                      </>
+                    ) : paragraph}
                   </p>
                 ))}
                 <p className="pt-2 text-pretty text-lg font-semibold leading-7 text-[#102b50] sm:pt-4 sm:text-xl sm:leading-8">

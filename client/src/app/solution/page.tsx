@@ -10,20 +10,20 @@ import ScrollReveal from "@/app/components/scroll-reveal/scroll-reveal";
 
 
 export const metadata: Metadata = {
-  title: 'The Solution: "ProblemEx"',
-  description: "Learn how ProblemEx by The True Topper develops Situational Knowledge and practical abilities for real-life problems, challenges and dilemmas.",
+  title: "The Solution: ProblemEx",
+  description: "ProblemEx by The True Topper helps individuals develop Situational Intelligence and practical abilities to navigate real-life challenges.",
   alternates: { canonical: "/solution" },
   openGraph: {
     siteName: "ProblemEx",
-    title: 'The Solution: "ProblemEx" | ProblemEx',
-    description: "Learn how ProblemEx by The True Topper develops Situational Knowledge and practical abilities for real-life problems, challenges and dilemmas.",
+    title: "The Solution: ProblemEx | ProblemEx",
+    description: "ProblemEx by The True Topper helps individuals develop Situational Intelligence and practical abilities to navigate real-life challenges.",
     type: "article",
     images: [{ url: "/problemEx.png", alt: "ProblemEx practical learning programme" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: 'The Solution: "ProblemEx" | ProblemEx',
-    description: "Learn how ProblemEx by The True Topper develops Situational Knowledge and practical abilities for real-life problems, challenges and dilemmas.",
+    title: "The Solution: ProblemEx | ProblemEx",
+    description: "ProblemEx by The True Topper helps individuals develop Situational Intelligence and practical abilities to navigate real-life challenges.",
     images: ["/problemEx.png"],
   },
 };
@@ -34,7 +34,7 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: siteUrl ? new URL("/", siteUrl).toString() : undefined },
-    { "@type": "ListItem", position: 2, name: 'The Solution: "ProblemEx"', item: siteUrl ? new URL("/solution", siteUrl).toString() : undefined },
+    { "@type": "ListItem", position: 2, name: "The Solution: ProblemEx", item: siteUrl ? new URL("/solution", siteUrl).toString() : undefined },
   ],
 };
 
@@ -62,8 +62,8 @@ export default function Page() {
       <div aria-hidden="true" className="pointer-events-none absolute -top-40 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-emerald-300/20 blur-[100px]" />
       <Navbar />
       <section className="relative mx-auto w-full max-w-7xl py-2 sm:py-4">
-        <nav aria-label="Breadcrumb" className="mx-auto max-w-6xl px-2 pt-3 text-sm text-slate-500"><Link className="font-semibold text-[#147b4b] hover:underline" href="/">Home</Link><span className="mx-2">/</span><span aria-current="page">The Solution: &quot;ProblemEx&quot;</span></nav>
-        <header className="px-2 py-5 text-center sm:py-7"><h1 className="mx-auto inline-block bg-gradient-to-r from-[#102b50] via-[#147b4b] to-[#159447] bg-clip-text text-balance text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl">The Solution: &quot;ProblemEx&quot;</h1></header>
+        <nav aria-label="Breadcrumb" className="mx-auto max-w-6xl px-2 pt-3 text-sm text-slate-500"><Link className="font-semibold text-[#147b4b] hover:underline" href="/">Home</Link><span className="mx-2">/</span><span aria-current="page">The Solution: ProblemEx</span></nav>
+        <header className="px-2 py-5 text-center sm:py-7"><h1 className="mx-auto inline-block bg-gradient-to-r from-[#102b50] via-[#147b4b] to-[#159447] bg-clip-text text-balance text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl">The Solution: ProblemEx</h1></header>
         {
           (
           <div className="mx-auto mt-2 w-full max-w-6xl space-y-10 text-left sm:mt-4 sm:space-y-12">
@@ -82,15 +82,15 @@ export default function Page() {
                   className="h-auto w-56 object-contain object-left sm:w-64"
                 />
                 <p className="mt-3 bg-gradient-to-r from-[#e11d48] via-[#c2410c] to-[#15803d] bg-clip-text text-left text-lg font-bold text-transparent sm:text-xl">
-                  Practical Skills to Exit Real-Life Problems
+                  <em>Practical Skills to Exit Real-Life Problems</em>
                 </p>
               </div>
               <div className="mx-auto mt-6 max-w-5xl space-y-4 sm:mt-7 sm:space-y-5">
                 <p className="text-pretty text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">
-                  The real world presents us with countless practical problems, challenges, difficult situations and dilemmas. Navigating them requires more than merely possessing knowledge. It requires the ability to confront situations, think clearly, make appropriate choices and find a way forward. It requires what we term as the &ldquo;Situational Knowledge&rdquo;.
+                  The real world presents us with countless practical problems, challenges, difficult situations and dilemmas. Navigating them requires more than merely possessing knowledge. It requires the ability to confront situations, think clearly, make appropriate choices and find a way forward. It requires what we term as the &ldquo;Situational Intelligence&rdquo;.
                 </p>
-                <p className="border-l-4 border-[#159447] bg-white/60 py-3 pl-5 pr-4 text-pretty text-base font-semibold leading-7 text-[#183b61] sm:pl-6 sm:text-lg sm:leading-8">
-                  ProblemEx by TTT is an initiative by The True Topper (TTT) to help individuals develop the practical abilities to navigate these real-life challenges by providing them &ldquo;Situational Knowledge&rdquo;.
+                <p className="rounded-2xl border-l-4 border-[#159447] bg-gradient-to-r from-emerald-50 via-white to-[#fff8e8] px-5 py-4 text-pretty text-base font-extrabold leading-7 text-[#102b50] shadow-sm sm:px-7 sm:py-5 sm:text-lg sm:leading-8">
+                  ProblemEx is an initiative of The True Topper (TTT) designed to help individuals develop &ldquo;Situational Intelligence&rdquo; and the practical abilities required to navigate real-life challenges.
                 </p>
               </div>
             </section>
@@ -105,10 +105,10 @@ export default function Page() {
                 ProblemEx = Problems + Exit.
               </p>
               <p className="mt-5 text-pretty text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">
-                The name ProblemEx embodies a simple yet powerful idea: equipping the individuals with the practical skills through which they can exit from the real-life problems, through which they can proudly say that this is my &ldquo;Ex Problem&rdquo;, which no longer exists in my life
+                The name ProblemEx embodies a simple yet powerful idea: equipping individuals with the practical abilities to navigate and overcome real-life problems, so that they can eventually look back at challenges that once troubled them and proudly say, &ldquo;These were my problems. They are now my Ex-Problems!&rdquo;
               </p>
               <blockquote className="mt-6 border-l-4 border-[#ed1c24] pl-5 text-pretty text-lg italic leading-8 text-[#183b61] sm:mt-8 sm:pl-7 sm:text-xl sm:leading-9">
-                Imagine being able to look back at the challenges that once troubled you and proudly say, &quot;These were the problems of my life. They are no longer problems in my life.&quot;
+                Imagine being able to look back at the challenges that once troubled you and proudly say, &ldquo;These were the problems of my life. They are no longer problems in my life.&rdquo;
               </blockquote>
               <p className="mt-5 text-base font-semibold text-[#147b4b] sm:text-lg">
                 That is the spirit behind ProblemEx.
@@ -139,7 +139,7 @@ export default function Page() {
               </h2>
               <div className="mt-5 space-y-5 text-pretty text-base leading-7 text-slate-700 sm:mt-6 sm:space-y-6 sm:text-lg sm:leading-8">
                 <p>
-                  Before we explain what our program ProblemEx actually is and how it works, let&apos;s first clarify what it is <strong>not</strong>.
+                  Before we explain what our programme ProblemEx actually is and how it works, let&apos;s first clarify what it is <strong>not</strong>.
                 </p>
                 <p>
                   Because when we talk about practical skills, real-life learning and solving life&apos;s problems, people tend to associate them with all sorts of programmes, courses and initiatives. And we&apos;d rather clear up those misconceptions first than leave you guessing!

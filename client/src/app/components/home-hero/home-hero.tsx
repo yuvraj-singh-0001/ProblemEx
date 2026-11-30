@@ -20,8 +20,8 @@ const problemSectionSlugs = [
 ];
 const getProblemSectionPath = (slug: string) => slug === "problem" ? "/problem" : `/${slug}`;
 const introLines = [
-  "ProblemEx turns real-life challenges into practical, usable solutions.",
-  "Explore everyday problems and discover ideas that can help solve them.",
+  "Practical Skills to Exit Real-Life Problems",
+  "Introducing to the world a unique creation from India, where knowledge is not only imparted but is also taught to be applied so that you can conquer life.",
 ];
 const introCompleteKey = "problemex-intro-complete";
 const handledDocumentKey = "problemex-intro-handled-document";
@@ -190,7 +190,7 @@ export default function HomeHero() {
             }}
             ref={headingRef}
           >
-            ProblemEx
+            ProblemEx by TTT
           </h1>
           <div className="intro-lines absolute min-h-8 space-y-2 px-2 text-center text-sm leading-6 sm:min-h-10 sm:text-lg sm:leading-8">
             {typedLines.map((line, index) =>
@@ -198,7 +198,7 @@ export default function HomeHero() {
                 <p
                   className={
                     index === 0
-                      ? "font-medium tracking-wide text-[#193c60]"
+                      ? "font-medium italic tracking-wide text-[#193c60]"
                       : "text-slate-600"
                   }
                   key={introLines[index]}

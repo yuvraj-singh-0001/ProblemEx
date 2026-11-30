@@ -50,7 +50,7 @@ export default function Page() {
         <div className="mx-auto mt-8 max-w-7xl space-y-5 text-pretty text-[17px] leading-8 text-slate-700 sm:mt-10 sm:space-y-6 sm:text-lg sm:leading-9">
           {point.blocks.map((block, index) => (
             block.type === "paragraph" ? (
-              <p key={"paragraph-" + index}>{block.text}</p>
+              <p className={index === point.blocks.length - 1 ? "rounded-2xl border-l-4 border-[#159447] bg-gradient-to-r from-emerald-50 via-white to-[#fff8e8] px-5 py-4 font-extrabold text-[#102b50] shadow-sm sm:px-7 sm:py-5" : ""} key={"paragraph-" + index}>{block.text}</p>
             ) : block.type === "list" ? (
               <div key={"list-" + index}>
                 <p>{block.intro}</p>

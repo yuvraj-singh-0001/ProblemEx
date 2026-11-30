@@ -76,20 +76,20 @@ const notProblemExConclusion = [
 
 
 export const metadata: Metadata = {
-  title: "What ProblemEx Is Not",
-  description: "Understand how ProblemEx differs from academic teaching, personality development, career guidance, counselling, therapy and vocational training.",
+  title: "What “ProblemEx” Is Not | ProblemEx",
+  description: "Discover what ProblemEx is not, and how academic knowledge, personality development, career guidance, relationships and life skills fit into its real-life approach.",
   alternates: { canonical: "/what-problemex-is-not" },
   openGraph: {
     siteName: "ProblemEx",
-    title: "What ProblemEx Is Not | ProblemEx",
-    description: "Understand how ProblemEx differs from academic teaching, personality development, career guidance, counselling, therapy and vocational training.",
+    title: "What “ProblemEx” Is Not | ProblemEx",
+    description: "Discover what ProblemEx is not, and how academic knowledge, personality development, career guidance, relationships and life skills fit into its real-life approach.",
     type: "article",
     images: [{ url: "/problemEx.png", alt: "ProblemEx practical learning programme" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "What ProblemEx Is Not | ProblemEx",
-    description: "Understand how ProblemEx differs from academic teaching, personality development, career guidance, counselling, therapy and vocational training.",
+    title: "What “ProblemEx” Is Not | ProblemEx",
+    description: "Discover what ProblemEx is not, and how academic knowledge, personality development, career guidance, relationships and life skills fit into its real-life approach.",
     images: ["/problemEx.png"],
   },
 };
@@ -100,7 +100,7 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: siteUrl ? new URL("/", siteUrl).toString() : undefined },
-    { "@type": "ListItem", position: 2, name: "What ProblemEx Is Not", item: siteUrl ? new URL("/what-problemex-is-not", siteUrl).toString() : undefined },
+    { "@type": "ListItem", position: 2, name: "What “ProblemEx” Is Not", item: siteUrl ? new URL("/what-problemex-is-not", siteUrl).toString() : undefined },
   ],
 };
 
@@ -128,15 +128,17 @@ export default function Page() {
       <div aria-hidden="true" className="pointer-events-none absolute -top-40 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-emerald-300/20 blur-[100px]" />
       <Navbar />
       <section className="relative mx-auto w-full max-w-7xl py-2 sm:py-4">
-        <nav aria-label="Breadcrumb" className="mx-auto max-w-6xl px-2 pt-3 text-sm text-slate-500"><Link className="font-semibold text-[#147b4b] hover:underline" href="/">Home</Link><span className="mx-2">/</span><span aria-current="page">What ProblemEx Is Not</span></nav>
-        <header className="px-2 py-7 text-center sm:py-10"><h1 className="mx-auto inline-block bg-gradient-to-r from-[#102b50] via-[#147b4b] to-[#159447] bg-clip-text text-balance text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl">What ProblemEx Is Not</h1></header>
+        <nav aria-label="Breadcrumb" className="mx-auto max-w-6xl px-2 pt-3 text-sm text-slate-500"><Link className="font-semibold text-[#147b4b] hover:underline" href="/">Home</Link><span className="mx-2">/</span><span aria-current="page">What “ProblemEx” Is Not</span></nav>
+        <header className="px-2 py-7 text-center sm:py-10"><h1 className="mx-auto inline-block bg-gradient-to-r from-[#102b50] via-[#147b4b] to-[#159447] bg-clip-text text-balance text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl">What “ProblemEx” Is Not</h1></header>
         {
           (
           <>
             <div className="mx-auto mt-5 max-w-7xl space-y-5 text-left sm:mt-7 sm:space-y-6">
               {notProblemExIntroduction.map((paragraph) => (
                 <p
-                  className="text-pretty text-[17px] leading-7 text-slate-700 sm:text-[19px] sm:leading-8"
+                  className={paragraph === "The whole is greater than the sum of its parts!"
+                    ? "rounded-2xl border-l-4 border-[#159447] bg-gradient-to-r from-emerald-50 via-white to-[#fff8e8] px-5 py-4 text-pretty text-lg font-extrabold leading-8 text-[#102b50] shadow-sm sm:px-7 sm:py-5 sm:text-xl sm:leading-9"
+                    : "text-pretty text-[17px] leading-7 text-slate-700 sm:text-[19px] sm:leading-8"}
                   key={paragraph}
                 >
                   {paragraph}
@@ -152,6 +154,9 @@ export default function Page() {
                   <article className="grid gap-5 py-7 sm:gap-7 sm:py-9 lg:grid-cols-[minmax(0,0.7fr)_minmax(0,1.3fr)] lg:gap-12">
                     <header className="self-start lg:pt-2">
                       <h2 className="text-balance text-xl font-extrabold leading-snug tracking-[-0.02em] text-[#102b50] sm:text-2xl">
+                        <span className="mr-2 inline-flex h-8 min-w-8 items-center justify-center rounded-full bg-[#e8f6ee] px-2 text-sm font-extrabold text-[#147b4b] sm:h-9 sm:min-w-9 sm:text-base">
+                          {index + 1}.
+                        </span>
                         {point.title}
                       </h2>
                       <span aria-hidden="true" className="mt-4 block h-1 w-12 rounded-full bg-gradient-to-r from-[#ed1c24] to-[#159447]" />
@@ -161,7 +166,7 @@ export default function Page() {
                       <p className="text-pretty text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
                         {point.not}
                       </p>
-                      <p className="text-pretty text-base font-bold leading-7 text-[#147b4b] sm:text-lg sm:leading-8">
+                      <p className="rounded-xl border-l-4 border-[#159447] bg-[#edf8f0] px-4 py-3 text-pretty text-base font-extrabold leading-7 text-[#147b4b] sm:px-5 sm:py-4 sm:text-lg sm:leading-8">
                         {point.butLead}
                       </p>
                       <p className="text-pretty text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
@@ -175,7 +180,7 @@ export default function Page() {
             <div className="mx-auto mt-14 max-w-7xl space-y-5 border-t border-[#d4e0e8] pt-8 text-left sm:mt-20 sm:space-y-6 sm:pt-12">
               {notProblemExConclusion.map((paragraph, index) => (
                 <p
-                  className={`text-pretty text-[17px] leading-7 sm:text-[19px] sm:leading-8 ${index === 2 ? "font-semibold text-[#183b61]" : "text-slate-700"}`}
+                  className={`text-pretty text-[17px] leading-7 sm:text-[19px] sm:leading-8 ${index === 1 ? "rounded-2xl border-l-4 border-[#159447] bg-gradient-to-r from-emerald-50 via-white to-[#fff8e8] px-5 py-4 font-extrabold text-[#102b50] shadow-sm sm:px-7 sm:py-5" : index === 2 ? "font-semibold text-[#183b61]" : "text-slate-700"}`}
                   key={paragraph}
                 >
                   {paragraph}
