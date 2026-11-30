@@ -66,7 +66,84 @@ function handleScrollTo(e: React.MouseEvent<HTMLAnchorElement>, targetId: string
   }
 }
 
-function MethodologyNode({ index }: { index: number }) {
+// 1. Mobile & Tablet Only Roadmap Component (< xl)
+export function MethodologyMobileMap({ className = "" }: { className?: string }) {
+  return (
+    <div className={`w-full max-w-xl sm:max-w-2xl ${className}`}>
+      <ol className="relative space-y-3.5 before:absolute before:bottom-6 before:left-[1.5rem] before:top-6 before:w-0.5 before:rounded-full before:bg-gradient-to-b before:from-[#147b4b] before:via-[#159497] before:to-[#ed1c24] sm:space-y-4 sm:before:left-[1.75rem]">
+        {methodologyMapLabels.map((label, index) => {
+          const accent = methodologyAccents[index];
+          const targetId = `methodology-${index + 1}`;
+
+          return (
+            <li
+              key={index}
+              className="group relative flex items-center gap-x-3 sm:gap-x-4"
+            >
+              {/* Circle Icon Button */}
+              <a
+                href={`#${targetId}`}
+                onClick={(e) => handleScrollTo(e, targetId)}
+                aria-label={`Scroll to ${label}`}
+                title={`Tap to scroll to: ${label}`}
+                className="relative z-10 flex h-12 w-12 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-[#34495c] bg-white shadow-[0_4px_14px_rgba(16,43,80,0.18)] transition-all duration-300 active:scale-95 group-hover:scale-105 sm:h-14 sm:w-14"
+              >
+                <span
+                  className="flex h-9 w-9 items-center justify-center rounded-full text-white shadow-inner sm:h-10 sm:w-10"
+                  style={{
+                    backgroundImage: `linear-gradient(145deg, color-mix(in srgb, ${accent} 80%, white), color-mix(in srgb, ${accent} 60%, #102b50))`,
+                  }}
+                >
+                  <svg
+                    aria-hidden="true"
+                    className="h-5 w-5 stroke-current"
+                    fill="none"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2"
+                    viewBox="0 0 24 24"
+                  >
+                    {methodologyIcons[index]}
+                  </svg>
+                </span>
+              </a>
+
+              {/* Pill Card Button */}
+              <a
+                href={`#${targetId}`}
+                onClick={(e) => handleScrollTo(e, targetId)}
+                aria-label={`Scroll to ${label}`}
+                title={`Tap to scroll to: ${label}`}
+                className="group/card relative flex min-h-12 min-w-0 flex-1 cursor-pointer items-center justify-between rounded-xl px-3.5 py-2.5 text-left text-[13px] font-extrabold leading-snug text-white shadow-[0_6px_16px_rgba(16,43,80,0.14)] transition-all duration-300 active:scale-[0.98] group-hover:scale-[1.01] group-hover:brightness-110 sm:min-h-[3.25rem] sm:rounded-2xl sm:px-4 sm:text-[15px]"
+                style={{
+                  backgroundImage: `linear-gradient(135deg, color-mix(in srgb, ${accent} 85%, #102b50), color-mix(in srgb, ${accent} 55%, #102b50))`,
+                }}
+              >
+                <span className="min-w-0 break-words pr-2">{label}</span>
+                <svg
+                  className="h-4 w-4 shrink-0 text-white/70 transition-transform duration-300 group-hover/card:translate-x-1 group-hover/card:text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  strokeWidth="2.5"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="m9 5 7 7-7 7"
+                  />
+                </svg>
+              </a>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  );
+}
+
+// Desktop (xl+) node in the 2-row cycle diagram
+function DesktopMethodologyNode({ index }: { index: number }) {
   const accent = methodologyAccents[index];
   const targetId = `methodology-${index + 1}`;
   const label = methodologyMapLabels[index];
@@ -78,44 +155,44 @@ function MethodologyNode({ index }: { index: number }) {
 
   return (
     <li
-      className="group relative z-[1] grid list-none grid-cols-[3.5rem_minmax(0,1fr)] items-start gap-x-3 sm:gap-x-4 xl:absolute xl:top-0 xl:-translate-x-1/2 xl:flex xl:flex-col xl:items-center xl:px-0 xl:text-center"
+      className="group absolute top-0 -translate-x-1/2 flex flex-col items-center px-0 text-center"
       style={{ left: leftPos }}
     >
-      {/* Circle Icon - clickable button */}
+      {/* Circle Icon Button */}
       <a
         href={`#${targetId}`}
         onClick={(e) => handleScrollTo(e, targetId)}
         aria-label={`Scroll to ${label}`}
         title={`Click to scroll to: ${label}`}
-        className="relative z-10 col-start-1 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border-y-2 border-[#34495c] bg-transparent shadow-[0_7px_18px_rgba(16,43,80,0.17)] transition duration-300 group-hover:-translate-y-1 group-hover:scale-105 group-hover:shadow-[0_14px_24px_rgba(16,43,80,0.25)] xl:h-[6.5rem] xl:w-[6.5rem]"
+        className="relative z-10 flex h-[6.5rem] w-[6.5rem] cursor-pointer items-center justify-center rounded-full border-y-2 border-[#34495c] bg-transparent shadow-[0_7px_18px_rgba(16,43,80,0.17)] transition duration-300 group-hover:-translate-y-1 group-hover:scale-105 group-hover:shadow-[0_14px_24px_rgba(16,43,80,0.25)]"
       >
         {hasTopDot && (
           <span
-            className="absolute -top-1.5 left-1/2 z-20 hidden h-3 w-3 -translate-x-1/2 rounded-full border-2 border-white shadow-sm xl:block"
+            className="absolute -top-1.5 left-1/2 z-20 h-3 w-3 -translate-x-1/2 rounded-full border-2 border-white shadow-sm"
             style={{ backgroundColor: accent }}
           />
         )}
         {hasLeftDot && (
           <span
-            className="absolute -left-1.5 top-1/2 z-20 hidden h-3 w-3 -translate-y-1/2 rounded-full border-2 border-white shadow-sm xl:block"
+            className="absolute -left-1.5 top-1/2 z-20 h-3 w-3 -translate-y-1/2 rounded-full border-2 border-white shadow-sm"
             style={{ backgroundColor: accent }}
           />
         )}
         {hasRightDot && (
           <span
-            className="absolute -right-1.5 top-1/2 z-20 hidden h-3 w-3 -translate-y-1/2 rounded-full border-2 border-white shadow-sm xl:block"
+            className="absolute -right-1.5 top-1/2 z-20 h-3 w-3 -translate-y-1/2 rounded-full border-2 border-white shadow-sm"
             style={{ backgroundColor: accent }}
           />
         )}
         <span
-          className="flex h-9 w-9 items-center justify-center rounded-full text-white shadow-[0_7px_15px_rgba(16,43,80,0.22)] xl:h-[5.1rem] xl:w-[5.1rem]"
+          className="flex h-[5.1rem] w-[5.1rem] items-center justify-center rounded-full text-white shadow-[0_7px_15px_rgba(16,43,80,0.22)]"
           style={{
             backgroundImage: `linear-gradient(145deg, color-mix(in srgb, ${accent} 78%, white), color-mix(in srgb, ${accent} 55%, #102b50))`,
           }}
         >
           <svg
             aria-hidden="true"
-            className="h-9 w-9 stroke-current sm:h-10 sm:w-10"
+            className="h-10 w-10 stroke-current"
             fill="none"
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -127,13 +204,13 @@ function MethodologyNode({ index }: { index: number }) {
         </span>
       </a>
 
-      {/* Pill Card - clickable button */}
+      {/* Pill Card Button */}
       <a
         href={`#${targetId}`}
         onClick={(e) => handleScrollTo(e, targetId)}
         aria-label={`Scroll to ${label}`}
         title={`Click to scroll to: ${label}`}
-        className="col-start-2 mt-0.5 inline-flex min-h-12 min-w-0 cursor-pointer items-center justify-center rounded-xl px-4 py-2.5 text-center text-xs font-extrabold leading-snug text-white shadow-[0_8px_18px_rgba(16,43,80,0.16)] transition-all duration-300 hover:scale-[1.04] hover:brightness-110 hover:shadow-[0_14px_24px_rgba(16,43,80,0.28)] active:scale-95 sm:text-sm xl:mt-4 xl:min-h-[3.25rem] xl:w-full xl:max-w-[10.75rem] xl:rounded-full xl:px-3 xl:text-[13px] 2xl:max-w-[11.25rem] 2xl:text-sm"
+        className="mt-4 inline-flex min-h-[3.25rem] w-full max-w-[10.75rem] cursor-pointer items-center justify-center rounded-full px-3 text-center text-[13px] font-extrabold leading-snug text-white shadow-[0_8px_18px_rgba(16,43,80,0.16)] transition-all duration-300 hover:scale-[1.04] hover:brightness-110 hover:shadow-[0_14px_24px_rgba(16,43,80,0.28)] active:scale-95 2xl:max-w-[11.25rem] 2xl:text-sm"
         style={{
           backgroundImage: `linear-gradient(135deg, color-mix(in srgb, ${accent} 80%, #102b50), color-mix(in srgb, ${accent} 55%, #102b50))`,
         }}
@@ -144,14 +221,8 @@ function MethodologyNode({ index }: { index: number }) {
   );
 }
 
-export default function MethodologyInteractiveMap() {
-  // SVG connector lines path coordinate calculations:
-  // Row 1 node centers: X = 120, 300, 480, 660, 840 (Y = 52)
-  // Row 2 node centers: X = 210, 390, 570, 750 (Y = 340, Circle top at Y = 288)
-  // Drop 1 (between 1 & 2): drops at X = 210 into Circle 6 top (Y = 288)
-  // Drop 2 (between 2 & 3): drops at X = 390 into Circle 7 top (Y = 288)
-  // Drop 3 (between 3 & 4): drops at X = 570 into Circle 8 top (Y = 288)
-  // Outer Loop: exits Circle 5 at (840, 52), loops around right at X = 975, enters Row 2 at (930, 340) and continues left to Circle 6 (210, 340)
+// 2. Desktop (xl+) Only Component
+export function MethodologyDesktopMap({ className = "" }: { className?: string }) {
   const connectorPathD =
     "M 120 52 H 930 C 970 52 975 70 975 100 V 292 C 975 322 970 340 930 340 H 210 " +
     "M 170 52 C 200 52 210 72 210 96 V 288 " +
@@ -161,13 +232,13 @@ export default function MethodologyInteractiveMap() {
   return (
     <section
       aria-label="Visual overview of the ProblemEx learning methodologies"
-      className="relative left-1/2 my-2 w-[min(calc(100vw_-_2rem),110rem)] max-w-[110rem] -translate-x-1/2 py-4 sm:py-7 xl:py-4"
+      className={`relative my-4 w-full py-4 sm:py-6 ${className}`}
     >
       <div className="relative mx-auto w-full max-w-[1200px] xl:h-[480px]">
         {/* Desktop SVG Connectors */}
         <svg
           aria-hidden="true"
-          className="learning-method-connector pointer-events-none absolute inset-0 z-0 hidden h-full w-full overflow-visible xl:block"
+          className="learning-method-connector pointer-events-none absolute inset-0 z-0 h-full w-full overflow-visible"
           preserveAspectRatio="none"
           viewBox="0 0 1000 480"
         >
@@ -180,22 +251,32 @@ export default function MethodologyInteractiveMap() {
         </svg>
 
         {/* Row 1: First 5 Methodologies */}
-        <ol className="relative grid list-none grid-cols-1 gap-x-5 gap-y-8 before:absolute before:bottom-8 before:left-6 before:top-8 before:w-0.5 before:rounded-full before:bg-gradient-to-b before:from-[#ed1c24] before:via-[#159497] before:to-[#159447] sm:grid-cols-2 sm:before:hidden xl:absolute xl:inset-x-0 xl:top-0 xl:h-[192px] xl:before:hidden">
+        <ol className="absolute inset-x-0 top-0 h-[192px] list-none">
           {[0, 1, 2, 3, 4].map((index) => (
-            <MethodologyNode index={index} key={index} />
+            <DesktopMethodologyNode index={index} key={index} />
           ))}
         </ol>
 
         {/* Row 2: Next 4 Methodologies */}
-        <ol
-          className="relative mx-auto mt-8 grid w-full list-none grid-cols-1 gap-x-5 gap-y-8 before:absolute before:bottom-8 before:left-6 before:top-8 before:w-0.5 before:rounded-full before:bg-gradient-to-b before:from-[#159497] before:via-[#ed1c24] before:to-[#147b4b] sm:grid-cols-2 sm:before:hidden xl:absolute xl:inset-x-0 xl:top-[288px] xl:mt-0 xl:h-[192px] xl:before:hidden"
-          start={6}
-        >
+        <ol className="absolute inset-x-0 top-[288px] h-[192px] list-none" start={6}>
           {[5, 6, 7, 8].map((index) => (
-            <MethodologyNode index={index} key={index} />
+            <DesktopMethodologyNode index={index} key={index} />
           ))}
         </ol>
       </div>
     </section>
+  );
+}
+
+export default function MethodologyInteractiveMap() {
+  return (
+    <>
+      <div className="xl:hidden">
+        <MethodologyMobileMap />
+      </div>
+      <div className="hidden xl:block">
+        <MethodologyDesktopMap />
+      </div>
+    </>
   );
 }

@@ -2,28 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/app/components/navbar/navbar";
 import ScrollReveal from "@/app/components/scroll-reveal/scroll-reveal";
-import MethodologyInteractiveMap from "./methodology-interactive-map";
-
-
-
-
+import { MethodologyMobileMap, MethodologyDesktopMap } from "./methodology-interactive-map";
 
 const learningApproachDescription =
   "Explore the ProblemEx learning approach and nine practical methodologies, including real-life case studies, discussions, decision-making, simulations, hands-on activities, field learning, collaboration and feedback.";
-
-const learningApproachKeywords = [
-  "ProblemEx learning approach",
-  "ProblemEx learning methodologies",
-  "practical learning for real-life situations",
-  "experiential learning and field-based learning",
-  "real-life case studies and simulations",
-  "interactive discussions and brainstorming",
-  "decision-making and problem-solving techniques",
-  "hands-on activities and gamified learning",
-  "collaborative learning and team activities",
-  "feedback reflection and learning reinforcement",
-  "Situational Intelligence learning",
-];
 
 const methodologies = [
   {
@@ -92,6 +74,12 @@ function SectionContent() {
             <span aria-hidden="true" className="h-1.5 w-16 rounded-full bg-gradient-to-r from-[#ed1c24] via-[#d99b16] to-[#159447] sm:mb-2" />
           </div>
         </ScrollReveal>
+
+        {/* Only on Mobile Screen (< xl): Design placed right under "Our Learning Methodologies" heading */}
+        <div className="mb-8 xl:hidden">
+          <MethodologyMobileMap />
+        </div>
+
         <ol className="learning-method-spine relative space-y-2 before:absolute before:bottom-5 before:left-[1.25rem] before:top-5 before:w-0.5 before:rounded-full before:bg-gradient-to-b before:from-[#147b4b] before:via-[#159497] before:to-[#ed1c24] sm:space-y-3 sm:before:left-[1.5rem]">
           {methodologies.map((methodology, index) => (
             <li id={`methodology-${index + 1}`} className="group relative grid list-none scroll-mt-28 rounded-2xl border-b border-[#dce6e9] py-6 transition-all duration-500 last:border-b-0 sm:scroll-mt-32 sm:py-8 grid-cols-[3.25rem_minmax(0,1fr)] gap-x-3 sm:grid-cols-[4rem_minmax(0,1fr)] sm:gap-x-5 lg:grid-cols-[4rem_minmax(16rem,0.8fr)_minmax(0,1.2fr)]" key={methodology.title}>
@@ -107,7 +95,8 @@ function SectionContent() {
         </ol>
       </section>
 
-      <MethodologyInteractiveMap />
+      {/* Only on Desktop / Laptop (xl+): 2-row Cycle Flowchart diagram */}
+      <MethodologyDesktopMap className="hidden xl:block" />
 
       <ScrollReveal>
         <section className="relative isolate overflow-hidden rounded-[2rem] border-y border-[#dce8e8] bg-gradient-to-r from-[#eef5f7] via-white to-[#eef7f1] px-5 py-8 sm:px-8 sm:py-10 lg:px-12">
@@ -122,7 +111,6 @@ function SectionContent() {
     </div>
   );
 }
-
 
 export const metadata: Metadata = {
   title: "The ProblemEx Learning Approach and Methodologies",
@@ -153,23 +141,6 @@ const breadcrumbSchema = {
   ],
 };
 
-const sections = [
-  { slug: "problem", title: "What Is the Problem?" },
-  { slug: "consequences-of-the-problem", title: "The Consequences of the Problem" },
-  { slug: "solution", title: "The Solution: ProblemEx" },
-  { slug: "what-problemex-is-not", title: "What ProblemEx Is Not" },
-  { slug: "core-philosophy-of-problemex", title: "The Core Philosophy of ProblemEx" },
-  { slug: "12-pillar-framework", title: "The 12-Pillar Framework" },
-  { slug: "problemex-learning-approach-and-methodologies", title: "The ProblemEx Learning Approach and Methodologies" },
-  { slug: "outcomes-and-benefits", title: "The Outcomes and Benefits" },
-  { slug: "how-problemex-is-different", title: "How ProblemEx Is Different" },
-  { slug: "structure-and-delivery-of-problemex", title: "The Structure and Delivery of ProblemEx" },
-  { slug: "advantages-of-problemex-for-schools", title: "The Advantages of ProblemEx for Schools" },
-  { slug: "get-in-touch", title: "Get in Touch" },
-];
-const problemIndex = 6;
-function pathFor(slug: string) { return slug === "problem" ? "/problem" : "/" + slug; }
-
 export default function Page() {
   return (
     <main className="relative min-h-[100svh] overflow-x-clip bg-[#f3f7fa] px-4 pb-8 pt-2 sm:px-6 sm:pb-12 sm:pt-3">
@@ -179,10 +150,7 @@ export default function Page() {
       <section className="relative mx-auto w-full max-w-7xl py-2 sm:py-4">
         <nav aria-label="Breadcrumb" className="mx-auto max-w-6xl px-2 pt-3 text-sm text-slate-500"><Link className="font-semibold text-[#147b4b] hover:underline" href="/">Home</Link><span className="mx-2">/</span><span aria-current="page">The ProblemEx Learning Approach and Methodologies</span></nav>
         <header className="px-2 py-7 text-center sm:py-10"><h1 className="mx-auto inline-block bg-gradient-to-r from-[#102b50] via-[#147b4b] to-[#159447] bg-clip-text text-balance text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl">The ProblemEx Learning Approach and Methodologies</h1></header>
-        {
-          <SectionContent />
-        }
-        
+        <SectionContent />
       </section>
     </main>
   );
