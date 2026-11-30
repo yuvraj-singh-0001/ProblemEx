@@ -8,7 +8,7 @@ import ScrollReveal from "@/app/components/scroll-reveal/scroll-reveal";
 
 
 const twelvePillarDescription =
-  "Explore ProblemEx's 12-pillar SKQ framework for students and adults, including 30 student sub-pillars, the professional Pillar 11 replacement, scope and limitations.";
+  "Explore ProblemEx's 12-pillar framework for real-life situations, including its scope, limitations and student framework.";
 
 const twelvePillarKeywords = [
   "ProblemEx 12-Pillar Framework",
@@ -17,13 +17,13 @@ const twelvePillarKeywords = [
   "scope and limitations of the 12-Pillar Framework",
   "real-life situations framework",
   "ProblemEx pillars",
-  "situational knowledge framework",
+  "situational intelligence framework",
   "real-life challenges and dilemmas",
   "ProblemEx student framework",
-  "Student Framework SKQ pillars",
+  "Student Framework pillars",
   "Teacher Professional and Adult Framework",
   "12 pillars framework for adults",
-  "30 SKQ sub-pillars",
+  "30 student sub-pillars",
   "ProblemEx framework for teachers and professionals",
   "31 professional framework sub-pillars",
 ];
@@ -465,7 +465,7 @@ function SectionContent() {
           <h2 className={sectionHeading}>A Framework, not a One-Size-Fits-All Programme</h2>
           <div className="mt-6 space-y-5 text-pretty text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">
             <p>
-              Every individual is unique. Their circumstances, experiences, challenges, strengths, weaknesses and requirements are different, and so are their learning and development needs. We therefore believe that a uniform programme cannot always deliver the best results for everyone. At ProblemEx, we endeavour to customise our programmes, giving appropriate emphasis and weightage to different pillars and sub-pillars, depending upon the individual's specific requirements, circumstances and objectives.
+              Every individual is unique. Their circumstances, experiences, challenges, strengths, weaknesses and requirements are different, and so are their learning and development needs. We therefore believe that a uniform programme cannot always deliver the best results for everyone. At ProblemEx, we endeavour to customise our programmes, giving appropriate emphasis and weightage to different pillars and sub-pillars, depending upon the individual&apos;s specific requirements, circumstances and objectives.
             </p>
             <p className="font-bold text-[#102b50]">
               The True Topper (TTT) believes in giving you what you need, not simply what we have. Because at ProblemEx, one size does not fit all.
@@ -476,6 +476,7 @@ function SectionContent() {
           </div>
         </section>
       </ScrollReveal>
+
     </div>
   );
 }

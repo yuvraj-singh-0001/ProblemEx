@@ -22,7 +22,7 @@ const outcomesKeywords = [
   "personality development and sound judgement",
   "recognising and seizing opportunities",
   "mental clarity and spiritual growth",
-  "Situational Knowledge benefits",
+  "Situational Intelligence benefits",
 ];
 
 const introduction = [
@@ -35,7 +35,7 @@ const introduction = [
 
 const outcomes = [
   {
-    title: "1. Greater Ability to Handle Real-Life Problems and Situations",
+    title: "Greater Ability to Handle Real-Life Problems and Situations",
     paragraphs: [
       "You will become better equipped to handle the real-life problems, challenges, situations and dilemmas that life throws your way. You will be better positioned to understand situations, assess your options, make appropriate decisions and find effective ways forward.",
       "Instead of feeling overwhelmed by every unfamiliar situation, you may gradually develop the ability to approach challenges with greater clarity, composure, confidence and resourcefulness.",
@@ -44,7 +44,7 @@ const outcomes = [
     ],
   },
   {
-    title: "2. Greater Independence, Self-Reliance and Personal Responsibility",
+    title: "Greater Independence, Self-Reliance and Personal Responsibility",
     paragraphs: [
       "You will become more capable of handling things on your own, rather than having to depend upon others for every small problem, decision or challenge.",
       "ProblemEx aims to help you develop the confidence and ability to stand on your own feet, take responsibility for your decisions and actions, manage everyday situations and become more self-reliant in life.",
@@ -52,7 +52,7 @@ const outcomes = [
     ],
   },
   {
-    title: "3. Greater Confidence and Self-Belief",
+    title: "Greater Confidence and Self-Belief",
     paragraphs: [
       "As you become better equipped to handle situations, make decisions, deal with challenges and find solutions, your confidence in your own abilities is likely to grow.",
       "Instead of constantly worrying about what might go wrong, feeling helpless when faced with unfamiliar circumstances or wondering whether you will be able to handle something, you may gradually develop a greater sense of assurance in your ability to face situations and figure things out.",
@@ -60,7 +60,7 @@ const outcomes = [
     ],
   },
   {
-    title: "4. Better Academic Focus, Growth and Performance",
+    title: "Better Academic Focus, Growth and Performance",
     paragraphs: [
       "Academic performance is not influenced by intelligence, hard work and study habits alone. Distractions, conflicts, stress, poor time management, unhealthy relationships, lack of discipline, confusion and numerous other real-life circumstances can affect a student's ability to learn and perform.",
       "As you learn to deal with these practical challenges more effectively, you may find yourself better able to concentrate on academics, make productive use of your time, manage distractions, maintain greater emotional stability and perform closer to your potential.",
@@ -68,15 +68,15 @@ const outcomes = [
     ],
   },
   {
-    title: "5. Enhanced Professional Effectiveness and Career Prospects",
+    title: "Enhanced Professional Effectiveness and Career Prospects",
     paragraphs: [
       "The ability to deal with workplace situations, take sound decisions, handle responsibilities, interact with people, adapt to challenges, manage conflicts, recognise opportunities and find solutions is invaluable in professional life.",
-      "Situational Knowledge can complement your academic qualifications and technical expertise, helping you become better equipped to navigate the practical realities of the workplace, improve your professional effectiveness, earn greater trust, seize opportunities and progress in your career.",
+      "Situational Intelligence can complement your academic qualifications and technical expertise, helping you become better equipped to navigate the practical realities of the workplace, improve your professional effectiveness, earn greater trust, seize opportunities and progress in your career.",
       "Your qualifications may help you get the opportunity. What you do when you get there may determine how far you go!",
     ],
   },
   {
-    title: "6. Healthier Relationships and Stronger Interpersonal Connections",
+    title: "Healthier Relationships and Stronger Interpersonal Connections",
     paragraphs: [
       "Relationships are not sustained merely by knowing what is right. They require the ability to understand people, navigate differences, communicate appropriately, manage disagreements, handle conflicts, recognise boundaries, demonstrate empathy and respond sensibly to situations.",
       "Whether it is dealing with parents, siblings, friends, classmates, colleagues, spouses, children or people you may not particularly like, the ability to understand and navigate interpersonal situations can make a tremendous difference.",
@@ -84,16 +84,16 @@ const outcomes = [
     ],
   },
   {
-    title: "7. Greater Awareness, Discernment and Protection from Potential Risks",
+    title: "Greater Awareness, Discernment and Protection from Potential Risks",
     paragraphs: [
       "Life is not just about solving problems after they arise. It is equally important to recognise situations that could potentially lead to problems, identify warning signs, exercise caution and avoid unnecessary risks.",
-      "As you develop your Situational Knowledge, you may become better equipped to recognise misleading information, spot potential scams, identify manipulative behaviour, resist undue pressure, question suspicious circumstances, distinguish genuine advice from misinformation and protect yourself from situations that could otherwise result in harm, exploitation, loss or regret.",
+      "As you develop your Situational Intelligence, you may become better equipped to recognise misleading information, spot potential scams, identify manipulative behaviour, resist undue pressure, question suspicious circumstances, distinguish genuine advice from misinformation and protect yourself from situations that could otherwise result in harm, exploitation, loss or regret.",
       "ProblemEx aims to help you become more aware, alert and discerning, so that you are not merely better equipped to deal with problems, but also better positioned to prevent certain problems from arising in the first place.",
       "Sometimes, the smartest solution to a problem is not to let it become a problem in the first place!",
     ],
   },
   {
-    title: "8. A More Mature, Balanced and Impactful Personality",
+    title: "A More Mature, Balanced and Impactful Personality",
     paragraphs: [
       "Your personality is not merely about how you look, how you speak or how you present yourself. It is also reflected in how you think, how you behave, how you handle situations, how you treat people, how you respond to challenges and how others experience your presence.",
       "As you develop greater maturity, sound judgement, self-assurance, awareness, empathy, composure, responsibility and the ability to navigate situations effectively, these qualities can contribute to the development of a more balanced, positive, pleasing and impactful personality.",
@@ -102,17 +102,17 @@ const outcomes = [
     ],
   },
   {
-    title: "9. A Greater Ability to Recognise and Seize Opportunities",
+    title: "A Greater Ability to Recognise and Seize Opportunities",
     paragraphs: [
       "Life doesn't only present us with problems to solve. It also presents us with opportunities to learn, grow, progress, create, achieve and transform our circumstances.",
       "But opportunities are not always obvious. Some arrive disguised as challenges, some require us to take calculated risks, some demand timely decisions, and some disappear simply because we failed to recognise their potential.",
-      "As you develop your Situational Knowledge, you may become better equipped to identify opportunities, assess their potential, recognise what they require, make informed choices and take timely action.",
+      "As you develop your Situational Intelligence, you may become better equipped to identify opportunities, assess their potential, recognise what they require, make informed choices and take timely action.",
       "Whether it is an academic opportunity, a career advancement, a business possibility, a personal initiative, an important relationship or a chance to make a meaningful contribution, your ability to recognise and respond to opportunities can make a significant difference.",
       "Because life isn't just about escaping problems. It's also about recognising the opportunities that can take you somewhere you never imagined!",
     ],
   },
   {
-    title: "10. Greater Mental Clarity, Peace and Space for Spiritual Growth",
+    title: "Greater Mental Clarity, Peace and Space for Spiritual Growth",
     paragraphs: [
       "When a significant portion of your time, energy and mental space is constantly consumed by unresolved problems, unnecessary conflicts, confusion, avoidable mistakes and situations you struggle to handle, it can become difficult to focus on deeper aspects of life.",
       "As you become better equipped to navigate these practical challenges, you may find yourself with greater mental peace, more time, better clarity and the freedom to devote yourself to pursuits that go beyond everyday struggles, including spiritual growth, self-exploration, contemplation and the deeper purpose of life.",
@@ -132,7 +132,7 @@ function SectionContent() {
           <div aria-hidden="true" className="pointer-events-none absolute -right-8 -top-10 -z-10 h-56 w-56 rounded-full bg-[#159497]/[0.08] blur-3xl sm:h-72 sm:w-72" />
           <div className="space-y-5 text-pretty text-[17px] leading-7 text-slate-700 sm:text-[19px] sm:leading-8">
             {introduction.map((paragraph, index) => (
-              <p className={index === 3 ? "border-l-4 border-[#159447] py-1 pl-5 text-lg font-extrabold text-[#147b4b] sm:text-xl" : ""} key={paragraph}>
+              <p className={index === 0 ? "border-l-4 border-[#159447] bg-emerald-50/70 py-3 pl-5 text-lg font-extrabold leading-8 text-[#102b50] sm:pl-6 sm:text-xl" : index === 3 ? "border-l-4 border-[#159447] py-1 pl-5 text-lg font-extrabold text-[#147b4b] sm:text-xl" : ""} key={paragraph}>
                 {paragraph}
               </p>
             ))}
@@ -156,8 +156,8 @@ function SectionContent() {
                   <div className="min-w-0">
                     <h2 className="text-balance text-lg font-extrabold leading-snug text-[#102b50] sm:text-xl">{outcome.title}</h2>
                     <div className="mt-4 space-y-3.5 text-pretty text-base leading-7 text-slate-600">
-                      {outcome.paragraphs.map((paragraph) => (
-                        <p key={paragraph}>{paragraph}</p>
+                      {outcome.paragraphs.map((paragraph, paragraphIndex) => (
+                        <p className={paragraphIndex === outcome.paragraphs.length - 1 ? "font-semibold text-[#183b61]" : ""} key={paragraph}>{paragraph}</p>
                       ))}
                     </div>
                   </div>
@@ -173,19 +173,19 @@ function SectionContent() {
 
 
 export const metadata: Metadata = {
-  title: "Outcomes and Benefits",
+  title: "The Outcomes and Benefits | ProblemEx",
   description: outcomesDescription,
   alternates: { canonical: "/outcomes-and-benefits" },
   openGraph: {
     siteName: "ProblemEx",
-    title: "Outcomes and Benefits | ProblemEx",
+    title: "The Outcomes and Benefits | ProblemEx",
     description: outcomesDescription,
     type: "article",
     images: [{ url: "/problemEx.png", alt: "ProblemEx practical learning programme" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Outcomes and Benefits | ProblemEx",
+    title: "The Outcomes and Benefits | ProblemEx",
     description: outcomesDescription,
     images: ["/problemEx.png"],
   },
@@ -197,7 +197,7 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: siteUrl ? new URL("/", siteUrl).toString() : undefined },
-    { "@type": "ListItem", position: 2, name: "ProblemEx Outcomes and Benefits", item: siteUrl ? new URL("/outcomes-and-benefits", siteUrl).toString() : undefined },
+    { "@type": "ListItem", position: 2, name: "The Outcomes and Benefits", item: siteUrl ? new URL("/outcomes-and-benefits", siteUrl).toString() : undefined },
   ],
 };
 

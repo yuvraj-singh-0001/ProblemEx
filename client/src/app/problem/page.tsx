@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Navbar from "@/app/components/navbar/navbar";
 import Image from "next/image";
 import ScrollReveal from "@/app/components/scroll-reveal/scroll-reveal";
@@ -175,26 +175,26 @@ export default function Page() {
       <div aria-hidden="true" className="pointer-events-none absolute -top-40 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-emerald-300/20 blur-[100px]" />
       <Navbar />
       <section className="relative mx-auto w-full max-w-7xl py-2 sm:py-4">
-        <header className="px-2 py-7 text-center sm:py-10"><h1 className="mx-auto inline-block bg-gradient-to-r from-[#102b50] via-[#147b4b] to-[#159447] bg-clip-text text-balance text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl">What Is the Problem?</h1></header>
+        <header className="px-2 pt-3 pb-5 text-center sm:pt-4 sm:pb-7"><h1 className="mx-auto inline-block bg-gradient-to-r from-[#102b50] via-[#147b4b] to-[#159447] bg-clip-text text-balance text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl">What Is the Problem?</h1></header>
         {
           (
           <>
-            <div className="mt-5 grid w-full min-w-0 items-center gap-5 sm:mt-7 sm:gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-12 xl:gap-16">
-              <div className="min-w-0 px-1 py-3 sm:px-2 sm:py-5 lg:pr-4">
+            <div className="mt-3 grid w-full min-w-0 items-center gap-6 sm:mt-5 sm:gap-8 lg:grid-cols-2 lg:gap-8 xl:gap-12">
+              <div className="min-w-0 py-1 sm:py-2">
                 <div className="space-y-4 text-pretty text-[17px] leading-7 text-slate-700 sm:space-y-5 sm:text-[19px] sm:leading-8">
                   {problemIntroduction.map((paragraph) => (
                     <p key={paragraph}>{paragraph}</p>
                   ))}
                 </div>
               </div>
-              <figure className="relative mx-auto aspect-square w-full min-w-0 max-w-[min(62svh,44rem)] lg:justify-self-end">
+              <figure className="relative mx-auto aspect-square w-full min-w-0 max-w-[340px] min-[400px]:max-w-[380px] sm:max-w-[450px] md:max-w-[480px] lg:max-w-[500px] xl:max-w-[540px] 2xl:max-w-[560px] lg:justify-self-center">
                 <Image
-                  alt="Six-part infographic showing the education and real-life challenges described in this section"
+                  alt="The Problem: Six-Part Infographic Wheel"
                   className="object-contain mix-blend-multiply"
                   fill
                   priority
-                  sizes="(max-width: 1024px) 100vw, 42vw"
-                  src="/The%20Problem_%20Six-Part%20Infographic%20Wheel.png"
+                  sizes="(max-width: 640px) 92vw, (max-width: 1024px) 70vw, 45vw"
+                  src="/theproblem.png"
                 />
               </figure>
             </div>

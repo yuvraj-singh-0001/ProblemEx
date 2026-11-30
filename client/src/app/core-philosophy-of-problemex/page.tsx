@@ -271,10 +271,7 @@ function SectionContent() {
               </li>
             ))}
           </ol>
-          <p className="mt-6 text-center text-lg font-extrabold tracking-wide text-[#102b50] sm:text-xl">
-            Entry SIQ <span className="px-2 text-[#159447]">&rarr;</span> ProblemEx <span className="px-2 text-[#159447]">&rarr;</span> Exit SIQ <span className="px-2 text-[#159447]">&rarr;</span> Measurable Development
-          </p>
-          <div className="mt-6 max-w-7xl space-y-5">
+          <div className="mt-8 max-w-7xl space-y-5 sm:mt-10">
             {paragraphs([
               "The difference between the Entry and Exit SIQ values is intended to provide an indicator of the development demonstrated during the ProblemEx programme.",
               "This transforms Situational Intelligence from an abstract concept into a structured developmental journey, with an assessment at the beginning, a programme designed to strengthen the capability, and an assessment at the end to evaluate the progress.",

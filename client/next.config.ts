@@ -44,6 +44,7 @@ const nextConfig: NextConfig = {
       { source: "/theoretical-education-limited-practical-application", destination: "/problem/theoretical-education-limited-practical-application", permanent: true },
       { source: "/degrees-yet-struggling-to-earn-a-livelihood", destination: "/problem/degrees-yet-struggling-to-earn-a-livelihood", permanent: true },
       { source: "/insufficient-vocational-technical-practical-skills", destination: "/problem/insufficient-vocational-technical-practical-skills", permanent: true },
+      { source: "/12-pillar-framework/problemex-for-educational-institutions", destination: "/problemex-for-educational-institutions", permanent: true },
     ]);
   },
   turbopack: {

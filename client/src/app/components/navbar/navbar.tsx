@@ -9,14 +9,14 @@ const problemSections = [
   "What ProblemEx Is Not", "The Core Philosophy of ProblemEx", "The 12-Pillar Framework",
   "The ProblemEx Learning Approach and Methodologies", "The Outcomes and Benefits",
   "How ProblemEx Is Different", "The Structure and Delivery of ProblemEx",
-  "The Advantages of ProblemEx for Schools", "Get in Touch",
+  "The Advantages of ProblemEx for Schools", "ProblemEx for Educational Institutions",
 ];
 const problemSectionSlugs = [
   "problem", "consequences-of-the-problem", "solution", "what-problemex-is-not",
   "core-philosophy-of-problemex", "12-pillar-framework",
   "problemex-learning-approach-and-methodologies", "outcomes-and-benefits",
   "how-problemex-is-different", "structure-and-delivery-of-problemex",
-  "advantages-of-problemex-for-schools", "get-in-touch",
+  "advantages-of-problemex-for-schools", "problemex-for-educational-institutions",
 ];
 const getProblemSectionPath = (slug: string) => slug === "problem" ? "/problem" : `/${slug}`;
 

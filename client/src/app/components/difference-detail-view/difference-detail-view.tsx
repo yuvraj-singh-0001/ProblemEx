@@ -81,7 +81,7 @@ export default function DifferenceDetailView({ point }: DifferenceDetailViewProp
                     href="/12-pillar-framework"
                     className="font-bold text-[#147b4b] underline decoration-[#159447]/60 underline-offset-4 transition hover:text-[#102b50] hover:decoration-[#102b50]"
                   >
-                    12 Pillars in ProblemEx Program
+                    12 Pillars in ProblemEx Programme
                   </Link>
                   , in which individuals actually encounter problems, challenges, situations and dilemmas. Rather than restricting learning to conventional subjects or isolated topics, we focus on the situations individuals may encounter in their student life, personal life, professional life, relationships, society and other spheres of life.
                 </p>

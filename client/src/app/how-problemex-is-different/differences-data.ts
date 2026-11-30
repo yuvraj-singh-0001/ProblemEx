@@ -49,7 +49,7 @@ export const differencesData: DifferencePoint[] = [
     glowTheme: "shadow-[0_12px_28px_rgba(234,179,8,0.22)]",
     paragraphs: [
       "Conventional learning is generally organised around subjects, chapters, concepts and predefined syllabi. ProblemEx takes a different perspective.",
-      "Our programme is organised around the broad areas of life, conceptualised as 12 Pillars in ProblemEx Program, in which individuals actually encounter problems, challenges, situations and dilemmas. Rather than restricting learning to conventional subjects or isolated topics, we focus on the situations individuals may encounter in their student life, personal life, professional life, relationships, society and other spheres of life.",
+      "Our programme is organised around the broad areas of life, conceptualised as 12 Pillars in ProblemEx Programme, in which individuals actually encounter problems, challenges, situations and dilemmas. Rather than restricting learning to conventional subjects or isolated topics, we focus on the situations individuals may encounter in their student life, personal life, professional life, relationships, society and other spheres of life.",
       "For instance, instead of merely teaching a concept such as communication, financial awareness, emotional regulation or critical thinking in isolation, we explore the situations in which these abilities become relevant, the challenges individuals may encounter, the mistakes they may make and the ways in which these situations can be navigated.",
       "This makes learning more relatable, contextual and connected to the practical realities of life.",
       "At ProblemEx, we don't just ask what you need to learn. We also ask what you need to be prepared for!",
@@ -109,6 +109,7 @@ export const differencesData: DifferencePoint[] = [
     paragraphs: [
       "A school student, a college graduate, a working professional and a parent may all encounter real-life problems, but their situations, priorities, experiences and requirements are certainly not the same.",
       "ProblemEx is built around a broad framework, but we don't believe that every individual must necessarily undergo an identical programme. We endeavour to adapt the programme, its focus, emphasis, delivery and learning experiences according to the participant's age, requirements, circumstances and objectives.",
+      "The programme may therefore be delivered and customised differently for different audiences, institutions and requirements, while remaining anchored to the core philosophy and framework of ProblemEx.",
       "This flexibility also enables us to work with schools, institutions, organisations and other stakeholders to develop programmes that address their specific requirements, while retaining the fundamental objectives of ProblemEx.",
       "Because what you need to learn, how you need to learn it and the situations you need to prepare for may not be the same as everyone else's.",
     ],
@@ -117,15 +118,15 @@ export const differencesData: DifferencePoint[] = [
     slug: "a-different-and-proprietary-framework",
     number: "08",
     index: 8,
-    title: "A Different and Proprietary Framework: Built Around Situational Knowledge, SKQ and SKI",
+    title: "A Different and Proprietary Framework: Built Around Situational Intelligence, SIQ and INSI",
     badgeBg: "from-[#9333ea] to-[#6b21a8]",
     glowTheme: "shadow-[0_12px_28px_rgba(147,51,234,0.22)]",
     paragraphs: [
-      "ProblemEx is not simply a collection of activities, topics or life skills assembled into a course. We have conceptualised and developed an overarching framework centred around Situational Knowledge, its development through the Situational Knowledge Quotient (SKQ) and its assessment through the Situational Knowledge Index (SKI).",
-      "This framework represents the conceptual foundation, structure and assessment architecture of ProblemEx. It brings together the different dimensions of Situational Knowledge, organises them into a structured framework of pillars and sub-pillars, and provides a basis for developing, assessing and progressively strengthening an individual's ability to navigate real-life situations.",
-      "We have invested considerable thought, effort and work in developing this framework because we believe that preparing individuals for real life deserves more than an ad hoc collection of lessons or activities. It deserves a structured, thoughtfully designed and comprehensive approach.",
-      "Our vision extends beyond individual participants. Through our proposed ProblemEx Certified Schools initiative, we also aim to recognise schools that make a conscious commitment to developing their students not only academically, but also in Situational Knowledge. The certification is intended to represent a school's commitment to integrating the development of practical abilities required to navigate real-life situations into the broader educational journey of its students.",
-      "ProblemEx is built around a proprietary conceptual and developmental framework that we have designed to make the development of Situational Knowledge more structured, purposeful and measurable.",
+      "ProblemEx is not simply a collection of activities, topics or life skills assembled into a course. The True Topper (TTT) has conceptualised and developed a framework centred around Situational Intelligence, its individual-level assessment construct, the Situational Intelligence Quotient (SIQ), and a structured 12-pillar framework designed to nurture and develop this capability.",
+      "This framework represents the conceptual foundation, structure and developmental architecture of ProblemEx. It brings together the different dimensions of Situational Intelligence, organises them into a structured framework of pillars and sub-pillars, and provides a basis for developing, assessing and progressively strengthening an individual's ability to navigate real-life situations.",
+      "The True Topper (TTT) has invested considerable thought, effort and work in developing this framework because it believes that preparing individuals for real life deserves more than an ad hoc collection of lessons or activities. It deserves a structured, thoughtfully designed and comprehensive approach.",
+      "Through the INSI (Institution Nurturing Situational Intelligence) initiative, TTT also seeks to recognise educational institutions that make a conscious commitment to nurturing Situational Intelligence among their students. Institutions successfully completing the prescribed ProblemEx programme and fulfilling the applicable programme requirements shall be certified by TTT as INSI.",
+      "ProblemEx is built around a proprietary conceptual and developmental framework designed to make the nurturing of Situational Intelligence more structured, purposeful and comprehensive.",
     ],
   },
 ];

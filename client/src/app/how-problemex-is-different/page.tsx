@@ -11,13 +11,13 @@ import { differencesData } from "./differences-data";
 export const metadata: Metadata = {
   title: "How ProblemEx Is Different",
   description:
-    "Discover how ProblemEx takes a fundamentally different perspective on learning and life preparation: from knowledge acquisition to real-time application, built around real-life situations and our proprietary Situational Knowledge framework.",
+    "Discover how ProblemEx differs through real-life learning, practical preparation, Situational Intelligence, the SIQ and a structured 12-pillar framework.",
   alternates: { canonical: "/how-problemex-is-different" },
   openGraph: {
     siteName: "ProblemEx",
     title: "How ProblemEx Is Different | ProblemEx",
     description:
-      "Discover how ProblemEx takes a fundamentally different perspective on learning and life preparation: from knowledge acquisition to real-time application, built around real-life situations and our proprietary Situational Knowledge framework.",
+      "Discover how ProblemEx differs through real-life learning, practical preparation, Situational Intelligence, the SIQ and a structured 12-pillar framework.",
     type: "article",
     images: [{ url: "/problemEx.png", alt: "ProblemEx practical learning programme" }],
   },
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "How ProblemEx Is Different | ProblemEx",
     description:
-      "Discover how ProblemEx takes a fundamentally different perspective on learning and life preparation: from knowledge acquisition to real-time application, built around real-life situations and our proprietary Situational Knowledge framework.",
+      "Discover how ProblemEx differs through real-life learning, practical preparation, Situational Intelligence, the SIQ and a structured 12-pillar framework.",
     images: ["/problemEx.png"],
   },
 };
@@ -93,39 +93,26 @@ export default function Page() {
 
         {/* Introduction Hero Section */}
         <ScrollReveal>
-          <div className="relative isolate mx-auto max-w-7xl overflow-hidden rounded-[2rem] border border-[#dce6ed] bg-white/90 p-6 shadow-[0_16px_40px_rgba(16,43,80,0.06)] backdrop-blur-sm sm:p-10 lg:p-12">
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute -right-10 -top-10 h-64 w-64 rounded-full bg-gradient-to-br from-emerald-200/30 via-teal-200/20 to-transparent blur-3xl"
-            />
-            <div className="relative z-10 space-y-6 text-pretty text-[17px] leading-8 text-slate-700 sm:text-[19px] sm:leading-9">
-              <p>
-                There is no shortage of courses, workshops, training programmes and initiatives promising to equip individuals with knowledge, skills and abilities to help them succeed in life. Many do valuable work in their respective fields.
-              </p>
+          <div className="mx-auto max-w-6xl space-y-5 py-2 text-pretty text-[17px] leading-8 text-slate-700 sm:space-y-6 sm:py-4 sm:text-[19px] sm:leading-9">
+            <p>
+              There is no shortage of courses, workshops, training programmes and initiatives promising to equip individuals with knowledge, skills and abilities to help them succeed in life. Many do valuable work in their respective fields.
+            </p>
 
-              {/* Crucial Highlighting Callout */}
-              <div className="rounded-2xl border-l-[5px] border-[#159447] bg-gradient-to-r from-[#edf7f1] via-[#f4faf6] to-white p-5 sm:p-6 shadow-sm">
-                <p className="text-lg font-extrabold leading-snug text-[#102b50] sm:text-xl lg:text-[1.35rem]">
-                  But ProblemEx is built around a fundamentally different perspective on learning and preparation for life.
-                </p>
-              </div>
+            <p className="text-lg font-extrabold leading-8 text-[#102b50] sm:text-xl sm:leading-9">
+              But ProblemEx is built around a fundamentally different perspective on learning and preparation for life.
+            </p>
 
-              <p>
-                Rather than merely focusing on what individuals should know or learn, ProblemEx focuses on the situations they may actually encounter in life, what those situations demand of them, and how they can become better equipped to navigate them.
-              </p>
+            <p>
+              Rather than merely focusing on what individuals should know or learn, ProblemEx focuses on the situations they may actually encounter in life, what those situations demand of them, and how they can become better equipped to navigate them.
+            </p>
 
-              <p>
-                This difference is reflected in our approach to learning, our curriculum, the abilities we seek to develop, the way we prepare participants for real-life situations, and the framework that underpins the entire programme.
-              </p>
+            <p>
+              This difference is reflected in our approach to learning, our curriculum, the abilities we seek to develop, the way we prepare participants for real-life situations, and the framework that underpins the entire programme.
+            </p>
 
-              {/* Lead-In Badge */}
-              <div className="pt-2">
-                <span className="inline-flex items-center gap-2 rounded-full border border-[#147b4b]/20 bg-gradient-to-r from-[#147b4b]/10 to-[#159447]/10 px-5 py-2 text-base font-extrabold text-[#147b4b] sm:text-lg">
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#159447]" />
-                  Here is what makes ProblemEx different:
-                </span>
-              </div>
-            </div>
+            <p className="pt-1 text-lg font-extrabold text-[#147b4b] sm:text-xl">
+              Here is what makes ProblemEx different:
+            </p>
           </div>
         </ScrollReveal>
 

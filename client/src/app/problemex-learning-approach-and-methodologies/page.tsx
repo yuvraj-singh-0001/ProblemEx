@@ -21,44 +21,44 @@ const learningApproachKeywords = [
   "hands-on activities and gamified learning",
   "collaborative learning and team activities",
   "feedback reflection and learning reinforcement",
-  "Situational Knowledge learning",
+  "Situational Intelligence learning",
 ];
 
 const methodologies = [
   {
-    title: "1. Learning Through Real-Life Stories, Examples, Case Studies and Situations",
+    title: "Learning Through Real-Life Stories, Examples, Case Studies and Situations",
     text: "We use real-life stories, incidents, examples, illustrations, case studies and hypothetical situations to bring learning to life. From everyday dilemmas and relatable experiences to unusual incidents, intriguing stories and complex real-world situations, we use these to introduce concepts, stimulate curiosity, encourage thinking and help participants understand how different situations unfold and how they can be navigated.",
   },
   {
-    title: "2. Interactive Discussions, Debates and Brainstorming",
+    title: "Interactive Discussions, Debates and Brainstorming",
     text: "Learning at ProblemEx is not a one-way street where trainers speak and participants simply listen. We encourage participants to question, express opinions, debate ideas, challenge assumptions, share experiences, brainstorm solutions and explore different perspectives. Our sessions are designed to stimulate curiosity, encourage independent thinking and make participants active contributors to the learning process.",
   },
   {
-    title: "3. Decision-Making and Problem-Solving Techniques",
+    title: "Decision-Making and Problem-Solving Techniques",
     text: "Making decisions and solving problems are among the most important abilities required to navigate real life, yet we often make decisions without adequately evaluating the factors that matter, or spend far too much time deliberating over them. At ProblemEx, we explore practical techniques for making better decisions, identifying and analysing problems, breaking complex problems into manageable components, distinguishing symptoms from underlying issues, evaluating options, recognising biases, avoiding common decision-making traps and arriving at more effective solutions.",
   },
   {
-    title: "4. Demonstrations and Guided Practice",
+    title: "Demonstrations and Guided Practice",
     text: "Sometimes, the best way to learn something is to see how it is done and then try it yourself. Wherever appropriate, our trainers demonstrate techniques, skills, approaches and processes, explain how they work, guide participants through their application and provide opportunities to practise, make mistakes, improve and develop confidence.",
   },
   {
-    title: "5. Role Plays and Simulations",
+    title: "Role Plays and Simulations",
     text: "What would you do if you were confronted with a difficult conversation, an unexpected crisis, a conflict, a negotiation or a challenging situation? Through role plays and simulations, participants step into different roles, experience situations first-hand, interact with others, make decisions and respond to challenges in a controlled learning environment, without having to face the actual consequences of those situations in real life.",
   },
   {
-    title: "6. Hands-On Activities, Exercises, Challenges and Gamified Learning",
+    title: "Hands-On Activities, Exercises, Challenges and Gamified Learning",
     text: "We incorporate hands-on activities, practical exercises, games, challenges, puzzles, tasks, competitions and gamified learning experiences wherever appropriate to make learning engaging, exciting and participatory. These activities may require participants to think creatively, solve problems, apply knowledge, collaborate, make decisions, work under constraints and accomplish specific objectives, while learning through the process itself.",
   },
   {
-    title: "7. Experiential and Field-Based Learning",
+    title: "Experiential and Field-Based Learning",
     text: "Learning need not always happen within four walls. Wherever appropriate, we take learning beyond the conventional classroom through field visits, real-world exposure, observation, interactions, practical experiences and activities in actual environments. These experiences enable participants to encounter the realities of the world, observe how things work, interact with people and situations, and learn from experiences that cannot always be recreated within a classroom.",
   },
   {
-    title: "8. Collaborative Learning, Group Projects and Team Activities",
+    title: "Collaborative Learning, Group Projects and Team Activities",
     text: "Participants may work individually, in pairs or in groups to undertake assignments, projects, tasks, challenges, research, investigations and other activities. They learn to collaborate, communicate, share responsibilities, exchange ideas, deal with differing opinions, contribute towards collective objectives and learn from one another's strengths, experiences and perspectives.",
   },
   {
-    title: "9. Feedback, Reflection and Learning Reinforcement",
+    title: "Feedback, Reflection and Learning Reinforcement",
     text: "Learning does not end when an activity, exercise or session is over. We encourage participants to reflect upon their experiences, decisions, responses, mistakes and outcomes. Through trainer feedback, peer feedback, discussions, reviews, reflection, takeaways and reinforcement activities, participants identify what they did well, what they could have done differently, what they learnt and how they can apply those lessons in future situations.",
   },
 ];
@@ -195,19 +195,19 @@ function SectionContent() {
 
 
 export const metadata: Metadata = {
-  title: "Learning Approach and Methodologies",
+  title: "The ProblemEx Learning Approach and Methodologies",
   description: learningApproachDescription,
   alternates: { canonical: "/problemex-learning-approach-and-methodologies" },
   openGraph: {
     siteName: "ProblemEx",
-    title: "Learning Approach and Methodologies | ProblemEx",
+    title: "The ProblemEx Learning Approach and Methodologies | ProblemEx",
     description: learningApproachDescription,
     type: "article",
     images: [{ url: "/problemEx.png", alt: "ProblemEx practical learning programme" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Learning Approach and Methodologies | ProblemEx",
+    title: "The ProblemEx Learning Approach and Methodologies | ProblemEx",
     description: learningApproachDescription,
     images: ["/problemEx.png"],
   },
@@ -219,7 +219,7 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: siteUrl ? new URL("/", siteUrl).toString() : undefined },
-    { "@type": "ListItem", position: 2, name: "ProblemEx Learning Approach and Methods", item: siteUrl ? new URL("/problemex-learning-approach-and-methodologies", siteUrl).toString() : undefined },
+    { "@type": "ListItem", position: 2, name: "The ProblemEx Learning Approach and Methodologies", item: siteUrl ? new URL("/problemex-learning-approach-and-methodologies", siteUrl).toString() : undefined },
   ],
 };
 

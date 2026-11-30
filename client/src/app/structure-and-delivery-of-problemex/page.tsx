@@ -42,47 +42,59 @@ const breadcrumbSchema = {
 
 const programmeLevels = [
   {
+    id: "lvl-1",
     level: "Level 1",
+    line1: "Students of",
+    line2: "Classes 3 and 4",
     target: "Students of Classes 3 and 4",
-    accent: "from-[#ef4444] to-[#dc2626]",
-    badgeBg: "bg-red-50 text-red-700 border-red-200",
+    color: "#eab308", // Golden yellow
   },
   {
+    id: "lvl-2",
     level: "Level 2",
+    line1: "Students of",
+    line2: "Classes 5 and 6",
     target: "Students of Classes 5 and 6",
-    accent: "from-[#f97316] to-[#ea580c]",
-    badgeBg: "bg-orange-50 text-orange-700 border-orange-200",
+    color: "#84cc16", // Lime green
   },
   {
+    id: "lvl-3",
     level: "Level 3",
+    line1: "Students of",
+    line2: "Classes 7 and 8",
     target: "Students of Classes 7 and 8",
-    accent: "from-[#eab308] to-[#ca8a04]",
-    badgeBg: "bg-amber-50 text-amber-800 border-amber-200",
+    color: "#06b6d4", // Cyan/Teal
   },
   {
+    id: "lvl-4",
     level: "Level 4",
+    line1: "Students of",
+    line2: "Classes 9 and 10",
     target: "Students of Classes 9 and 10",
-    accent: "from-[#10b981] to-[#059669]",
-    badgeBg: "bg-emerald-50 text-emerald-700 border-emerald-200",
+    color: "#0284c7", // Sky blue
   },
   {
+    id: "lvl-5",
     level: "Level 5",
+    line1: "Students of",
+    line2: "Classes 11 and 12",
     target: "Students of Classes 11 and 12",
-    accent: "from-[#06b6d4] to-[#0891b2]",
-    badgeBg: "bg-cyan-50 text-cyan-700 border-cyan-200",
+    color: "#f97316", // Orange
   },
   {
+    id: "lvl-6",
     level: "Level 6",
+    line1: "College-going",
+    line2: "students",
     target: "College-going students",
-    accent: "from-[#3b82f6] to-[#2563eb]",
-    badgeBg: "bg-blue-50 text-blue-700 border-blue-200",
+    color: "#8b5cf6", // Purple/violet
   },
   {
+    id: "lvl-7",
     level: "Level 7",
     target:
       "Graduates and individuals pursuing postgraduate studies, higher education, competitive examinations, professional entrance examinations and other similar pursuits, including Civil Services examinations.",
-    accent: "from-[#8b5cf6] to-[#7c3aed]",
-    badgeBg: "bg-purple-50 text-purple-700 border-purple-200",
+    color: "#1d4ed8", // Deep blue
   },
 ];
 
@@ -115,28 +127,22 @@ export default function Page() {
 
         {/* Hero Section Header */}
         <header className="mx-auto mt-6 max-w-5xl text-center sm:mt-10">
-          <h1 className="bg-gradient-to-r from-[#102b50] via-[#147b4b] to-[#159447] bg-clip-text text-balance text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl lg:text-[3.25rem]">
+          <h1 className="bg-gradient-to-r from-[#102b50] via-[#147b4b] to-[#159447] bg-clip-text pb-2 text-balance text-3xl font-extrabold tracking-tight text-transparent sm:pb-3 sm:text-5xl lg:text-[3.25rem]">
             The Structure and Delivery of ProblemEx
           </h1>
           <span
             aria-hidden="true"
-            className="mx-auto mt-5 block h-1.5 w-20 rounded-full bg-gradient-to-r from-[#ed1c24] via-[#f97316] to-[#159447]"
+            className="mx-auto mt-3 block h-1.5 w-20 rounded-full bg-gradient-to-r from-[#ed1c24] via-[#f97316] to-[#159447] sm:mt-4"
           />
         </header>
 
-        <div className="mx-auto mt-10 max-w-6xl space-y-12 sm:mt-16 sm:space-y-16">
+        <div className="mx-auto mt-10 max-w-7xl space-y-12 sm:mt-16 sm:space-y-16">
           {/* ========================================================
               SECTION A: Programme Levels
              ======================================================== */}
           <ScrollReveal>
-            <section
-              aria-labelledby="section-a-heading"
-              className="rounded-3xl border border-[#dce6ed] bg-white/90 p-6 shadow-[0_12px_32px_rgba(16,43,80,0.05)] backdrop-blur-sm sm:p-10"
-            >
-              <div className="flex items-center gap-3">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#102b50] to-[#183b61] text-base font-bold text-white shadow-sm sm:h-12 sm:w-12 sm:text-lg">
-                  A
-                </span>
+            <section aria-labelledby="section-a-heading" className="border-t border-[#d4e0e8] pt-8 sm:pt-10">
+              <div>
                 <h2
                   id="section-a-heading"
                   className="text-balance text-2xl font-extrabold tracking-tight text-[#102b50] sm:text-3xl"
@@ -151,36 +157,167 @@ export default function Page() {
                 activities and content are appropriately suited to the participants.
               </p>
 
-              <div className="mt-8 rounded-2xl border border-[#e2e8f0] bg-[#f8fafc] p-5 sm:p-7">
-                <p className="text-base font-bold text-[#102b50] sm:text-lg">
+              <div className="mt-8">
+                <p className="text-base font-extrabold text-[#147b4b] sm:text-lg">
                   The programme is currently structured into the following seven levels:
                 </p>
 
-                <div className="mt-6 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+                {/*
+                  =====================================================================
+                  DIAMOND LEVEL CARDS (Extra Large, High-Fidelity)
+                  - PC / Laptop: 4 columns across width, large cards (up to 365px each)
+                  - Level 7: Spans 2 columns on PC, huge card (up to 560px) with ample text room
+                  - Mobile: 1 card per row, large and prominent (~2 fit screen length)
+                  - Diamond fills 90%+ of the card box (325px diagonal in 360px box)
+                  - Arrow: Compact U-wrap around bottom vertex only
+                  - Accent diamond: Sits right on top vertex
+                  - Text: 2 clean lines for Levels 1-6, well-padded box for Level 7 (zero overflow)
+                  =====================================================================
+                */}
+                <ol className="mt-10 mb-8 grid grid-cols-1 justify-items-center gap-12 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4 lg:gap-6 xl:gap-8 sm:mb-16">
                   {programmeLevels.map((lvl, index) => {
-                    const isLast = index === programmeLevels.length - 1;
+                    const isLevel7 = index === 6;
                     return (
-                      <div
-                        key={lvl.level}
-                        className={`group relative flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-[#159447]/60 hover:shadow-md ${
-                          isLast ? "sm:col-span-2 lg:col-span-3" : ""
+                      <li
+                        key={lvl.id}
+                        className={`group relative mx-auto aspect-square transition-all duration-300 hover:-translate-y-2 ${
+                          isLevel7
+                            ? "w-full max-w-[345px] min-[390px]:max-w-[365px] min-[430px]:max-w-[390px] sm:max-w-[420px] lg:max-w-[475px] xl:max-w-[520px] sm:col-span-2"
+                            : "w-full max-w-[325px] min-[390px]:max-w-[345px] min-[430px]:max-w-[370px] sm:max-w-[290px] lg:max-w-[285px] xl:max-w-[310px]"
                         }`}
                       >
-                        <div className="flex items-center justify-between gap-3">
-                          <span
-                            className={`inline-flex items-center rounded-lg border px-3 py-1 text-xs font-extrabold uppercase tracking-wider ${lvl.badgeBg}`}
-                          >
-                            {lvl.level}
-                          </span>
-                          <span className="text-xs font-semibold text-slate-400">Step {index + 1} of 7</span>
-                        </div>
-                        <p className="mt-3 text-pretty text-[15px] font-medium leading-relaxed text-slate-800 sm:text-base">
-                          {lvl.target}
-                        </p>
-                      </div>
+                        {/* ── High-Fidelity Vector Card (100% Proportional, Zero Overflow on All Screens) ── */}
+                        <svg
+                          aria-hidden="true"
+                          className="absolute inset-0 h-full w-full overflow-visible"
+                          fill="none"
+                          viewBox="0 0 340 340"
+                        >
+                          <defs>
+                            <filter id={`sh-${lvl.id}`} height="170%" width="170%" x="-25%" y="-25%">
+                              <feDropShadow dx="0" dy="16" floodColor="#0f172a" floodOpacity="0.14" stdDeviation="15" />
+                              <feDropShadow dx="0" dy="4"  floodColor="#0f172a" floodOpacity="0.06" stdDeviation="5"  />
+                            </filter>
+                          </defs>
+
+                          {/* Dotted V-chevron above the diamond */}
+                          <path
+                            d="M 56 120 L 170 6 L 284 120"
+                            stroke="#64748b"
+                            strokeDasharray="2 15"
+                            strokeLinecap="round"
+                            strokeWidth="2.8"
+                          />
+
+                          {/* White diamond card (212×212 rotated 45° fills 300px of the 340px box) */}
+                          <rect
+                            fill="#ffffff"
+                            filter={`url(#sh-${lvl.id})`}
+                            height="212"
+                            rx="26"
+                            ry="26"
+                            transform="rotate(45 170 170)"
+                            width="212"
+                            x="64"
+                            y="64"
+                          />
+
+                          {/* Top Accent Diamond — 100% inside white card surface near top apex */}
+                          <rect
+                            fill={lvl.color}
+                            height="22"
+                            rx="4"
+                            ry="4"
+                            transform="rotate(45 170 58)"
+                            width="22"
+                            x="159"
+                            y="47"
+                          />
+
+                          {/* Curved arrow: starts below left corner, wraps bottom vertex, and points up-right below right corner */}
+                          <path
+                            d="M 42 217 L 138 313 A 45 45 0 0 0 202 313 L 275 240"
+                            stroke={lvl.color}
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="5.5"
+                          />
+
+                          {/* Arrowhead at -45° pointing up-right */}
+                          <polygon
+                            fill={lvl.color}
+                            points="0,-6.5 13,0 0,6.5"
+                            transform="translate(276, 239) rotate(-45)"
+                          />
+
+                          {/* Card Text: Scaled 100% proportionally in SVG vector space */}
+                          {isLevel7 ? (
+                            <g textAnchor="middle">
+                              <text
+                                fill="#0f172a"
+                                fontSize="24.5"
+                                fontWeight="800"
+                                letterSpacing="-0.02em"
+                                style={{ fontFamily: "inherit" }}
+                                x="170"
+                                y="112"
+                              >
+                                {lvl.level}
+                              </text>
+                              <text
+                                fill="#334155"
+                                fontSize="11.4"
+                                fontWeight="600"
+                                letterSpacing="-0.01em"
+                                style={{ fontFamily: "inherit" }}
+                                x="170"
+                                y="136"
+                              >
+                                <tspan dy="0" x="170">Graduates and individuals pursuing</tspan>
+                                <tspan dy="15.8" x="170">postgraduate studies, higher education,</tspan>
+                                <tspan dy="15.8" x="170">competitive examinations, professional</tspan>
+                                <tspan dy="15.8" x="170">entrance examinations and other</tspan>
+                                <tspan dy="15.8" x="170">similar pursuits, including Civil</tspan>
+                                <tspan dy="15.8" x="170">Services examinations.</tspan>
+                              </text>
+                            </g>
+                          ) : (
+                            <g textAnchor="middle">
+                              <text
+                                fill="#0f172a"
+                                fontSize="24.5"
+                                fontWeight="800"
+                                letterSpacing="-0.02em"
+                                style={{ fontFamily: "inherit" }}
+                                x="170"
+                                y="128"
+                              >
+                                {lvl.level}
+                              </text>
+                              <text
+                                fill="#334155"
+                                fontSize="16"
+                                fontWeight="700"
+                                letterSpacing="-0.01em"
+                                style={{ fontFamily: "inherit" }}
+                                x="170"
+                                y="168"
+                              >
+                                <tspan dy="0" x="170">{lvl.line1}</tspan>
+                                <tspan dy="23" x="170">{lvl.line2}</tspan>
+                              </text>
+                            </g>
+                          )}
+                        </svg>
+
+                        {/* Accessible description for screen readers */}
+                        <span className="sr-only">
+                          {lvl.level}: {lvl.target}
+                        </span>
+                      </li>
                     );
                   })}
-                </div>
+                </ol>
               </div>
 
               <p className="mt-6 text-pretty text-[17px] leading-8 text-slate-700 sm:text-lg sm:leading-9">
@@ -195,14 +332,8 @@ export default function Page() {
               SECTION B: Learning Formats
              ======================================================== */}
           <ScrollReveal>
-            <section
-              aria-labelledby="section-b-heading"
-              className="rounded-3xl border border-[#dce6ed] bg-white/90 p-6 shadow-[0_12px_32px_rgba(16,43,80,0.05)] backdrop-blur-sm sm:p-10"
-            >
-              <div className="flex items-center gap-3">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#102b50] to-[#183b61] text-base font-bold text-white shadow-sm sm:h-12 sm:w-12 sm:text-lg">
-                  B
-                </span>
+            <section aria-labelledby="section-b-heading" className="border-t border-[#d4e0e8] pt-8 sm:pt-10">
+              <div>
                 <h2
                   id="section-b-heading"
                   className="text-balance text-2xl font-extrabold tracking-tight text-[#102b50] sm:text-3xl"
@@ -216,9 +347,9 @@ export default function Page() {
                 best suits their individual learning requirements, preferences and circumstances.
               </p>
 
-              <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+              <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-10">
                 {/* Format 1: One-on-One Programme */}
-                <div className="flex flex-col justify-between rounded-2xl border-2 border-emerald-100 bg-gradient-to-b from-[#f7fbf9] to-white p-6 shadow-sm transition-all hover:border-[#159447]/60 hover:shadow-md sm:p-7">
+                <div className="border-l-2 border-[#159447]/60 pl-5 sm:pl-7">
                   <div>
                     <div className="flex items-center gap-3">
                       <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#147b4b] text-white">
@@ -238,7 +369,7 @@ export default function Page() {
                 </div>
 
                 {/* Format 2: Batch-Based Programme */}
-                <div className="flex flex-col justify-between rounded-2xl border-2 border-blue-100 bg-gradient-to-b from-[#f8fbfe] to-white p-6 shadow-sm transition-all hover:border-[#0284c7]/60 hover:shadow-md sm:p-7">
+                <div className="border-l-2 border-[#0284c7]/60 pl-5 sm:pl-7">
                   <div>
                     <div className="flex items-center gap-3">
                       <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0284c7] text-white">
@@ -258,12 +389,10 @@ export default function Page() {
                 </div>
               </div>
 
-              <div className="mt-6 rounded-2xl border border-[#d8e6df] bg-[#f4faf7] p-4 text-center sm:p-5">
-                <p className="text-base font-bold text-[#147b4b] sm:text-lg">
+              <p className="mt-6 border-l-4 border-[#159447] pl-5 text-base font-extrabold leading-7 text-[#147b4b] sm:pl-6 sm:text-lg sm:leading-8">
                   Both formats are designed to deliver the core philosophy, framework and learning objectives of
                   ProblemEx.
-                </p>
-              </div>
+              </p>
             </section>
           </ScrollReveal>
 
@@ -271,14 +400,8 @@ export default function Page() {
               SECTION C: Modes of Delivery
              ======================================================== */}
           <ScrollReveal>
-            <section
-              aria-labelledby="section-c-heading"
-              className="rounded-3xl border border-[#dce6ed] bg-white/90 p-6 shadow-[0_12px_32px_rgba(16,43,80,0.05)] backdrop-blur-sm sm:p-10"
-            >
-              <div className="flex items-center gap-3">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#102b50] to-[#183b61] text-base font-bold text-white shadow-sm sm:h-12 sm:w-12 sm:text-lg">
-                  C
-                </span>
+            <section aria-labelledby="section-c-heading" className="border-t border-[#d4e0e8] pt-8 sm:pt-10">
+              <div>
                 <h2
                   id="section-c-heading"
                   className="text-balance text-2xl font-extrabold tracking-tight text-[#102b50] sm:text-3xl"
@@ -292,9 +415,9 @@ export default function Page() {
                 depending upon the programme format and delivery arrangements.
               </p>
 
-              <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+              <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-10">
                 {/* Mode 1: Online Programme */}
-                <div className="rounded-2xl border-2 border-teal-100 bg-gradient-to-b from-[#f5fbfb] to-white p-6 shadow-sm transition-all hover:border-[#0d9488]/60 hover:shadow-md sm:p-7">
+                <div className="border-l-2 border-[#0d9488]/60 pl-5 sm:pl-7">
                   <div className="flex items-center gap-3">
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0d9488] text-white">
                       <svg aria-hidden="true" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -307,7 +430,7 @@ export default function Page() {
                     <p>
                       The online programme is a comprehensive learning experience in its own right. Through interactive
                       sessions, discussions, practical exercises, real-life situations, activities, case studies and
-                      other learning methodologies, participants can develop and strengthen their Situational Knowledge
+                      other learning methodologies, participants can develop and strengthen their Situational Intelligence
                       from the convenience of their homes.
                     </p>
                     <p>
@@ -319,7 +442,7 @@ export default function Page() {
                 </div>
 
                 {/* Mode 2: Physical Programme */}
-                <div className="rounded-2xl border-2 border-amber-100 bg-gradient-to-b from-[#fefbf7] to-white p-6 shadow-sm transition-all hover:border-[#f59e0b]/60 hover:shadow-md sm:p-7">
+                <div className="border-l-2 border-[#d97706]/60 pl-5 sm:pl-7">
                   <div className="flex items-center gap-3">
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#d97706] text-white">
                       <svg aria-hidden="true" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -349,14 +472,8 @@ export default function Page() {
               SECTION D: Programme Duration
              ======================================================== */}
           <ScrollReveal>
-            <section
-              aria-labelledby="section-d-heading"
-              className="rounded-3xl border border-[#dce6ed] bg-white/90 p-6 shadow-[0_12px_32px_rgba(16,43,80,0.05)] backdrop-blur-sm sm:p-10"
-            >
-              <div className="flex items-center gap-3">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#102b50] to-[#183b61] text-base font-bold text-white shadow-sm sm:h-12 sm:w-12 sm:text-lg">
-                  D
-                </span>
+            <section aria-labelledby="section-d-heading" className="border-t border-[#d4e0e8] pt-8 sm:pt-10">
+              <div>
                 <h2
                   id="section-d-heading"
                   className="text-balance text-2xl font-extrabold tracking-tight text-[#102b50] sm:text-3xl"
@@ -370,53 +487,20 @@ export default function Page() {
                 structured sequence of 10 sessions.
               </p>
 
-              {/* 3 Metric Cards */}
-              <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
-                <div className="flex flex-col items-center justify-center rounded-2xl border border-emerald-200/90 bg-gradient-to-br from-[#f2faf6] to-white p-6 text-center shadow-sm">
-                  <span className="text-3xl font-extrabold text-[#147b4b] sm:text-4xl">10</span>
-                  <span className="mt-2 text-sm font-bold uppercase tracking-wider text-slate-500">Total Sessions</span>
-                  <p className="mt-1 text-xs font-medium text-slate-600">Structured Sequence</p>
-                </div>
-
-                <div className="flex flex-col items-center justify-center rounded-2xl border border-blue-200/90 bg-gradient-to-br from-[#f3f8fd] to-white p-6 text-center shadow-sm">
-                  <span className="text-3xl font-extrabold text-[#0284c7] sm:text-4xl">1 / Week</span>
-                  <span className="mt-2 text-sm font-bold uppercase tracking-wider text-slate-500">Frequency</span>
-                  <p className="mt-1 text-xs font-medium text-slate-600">1 session per week</p>
-                </div>
-
-                <div className="flex flex-col items-center justify-center rounded-2xl border border-purple-200/90 bg-gradient-to-br from-[#f8f5fd] to-white p-6 text-center shadow-sm">
-                  <span className="text-3xl font-extrabold text-[#7c3aed] sm:text-4xl">~2.5 Months</span>
-                  <span className="mt-2 text-sm font-bold uppercase tracking-wider text-slate-500">Duration</span>
-                  <p className="mt-1 text-xs font-medium text-slate-600">Approximately 2.5 months</p>
-                </div>
-              </div>
-
-              {/* Exact Bullet List */}
-              <div className="mt-6 rounded-2xl border border-slate-200 bg-[#f8fafc] p-5 sm:p-6">
-                <ul className="space-y-2.5 text-base font-semibold text-[#102b50] sm:text-[17px]">
-                  <li className="flex items-center gap-3">
-                    <span className="h-2 w-2 rounded-full bg-[#147b4b]" />
-                    <span>Total Sessions: 10</span>
-                  </li>
-                  <li className="flex items-center gap-3">
-                    <span className="h-2 w-2 rounded-full bg-[#0284c7]" />
-                    <span>Frequency: 1 session per week</span>
-                  </li>
-                  <li className="flex items-center gap-3">
-                    <span className="h-2 w-2 rounded-full bg-[#7c3aed]" />
-                    <span>Programme Duration: Approximately 2.5 months</span>
-                  </li>
-                </ul>
-              </div>
+              <ul className="mt-6 grid gap-x-8 divide-y divide-[#dce6ed] border-y border-[#dce6ed] text-base font-semibold text-[#102b50] sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:text-[17px]">
+                <li className="py-4 sm:py-5">Total Sessions: 10</li>
+                <li className="py-4 sm:px-6 sm:py-5">Frequency: 1 session per week</li>
+                <li className="py-4 sm:px-6 sm:py-5">Programme Duration: Approximately 2.5 months</li>
+              </ul>
 
               <div className="mt-6 space-y-4 text-pretty text-[17px] leading-8 text-slate-700 sm:text-lg sm:leading-9">
                 <p>
                   The sessions are structured to progressively expose participants to different areas of Situational
-                  Knowledge and equip them with practical abilities to navigate real-life situations.
+                  Intelligence and equip them with practical abilities to navigate real-life situations.
                 </p>
                 <p>
                   The detailed session-wise programme structure, content, framework and coverage of the various Situational
-                  Knowledge Pillars will be shared with participants upon enrolment.
+                  Intelligence Pillars will be shared with participants upon enrolment.
                 </p>
               </div>
             </section>
@@ -426,14 +510,8 @@ export default function Page() {
               SECTION E: Programme Fees
              ======================================================== */}
           <ScrollReveal>
-            <section
-              aria-labelledby="section-e-heading"
-              className="rounded-3xl border border-[#dce6ed] bg-white/90 p-6 shadow-[0_12px_32px_rgba(16,43,80,0.05)] backdrop-blur-sm sm:p-10"
-            >
-              <div className="flex items-center gap-3">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#102b50] to-[#183b61] text-base font-bold text-white shadow-sm sm:h-12 sm:w-12 sm:text-lg">
-                  E
-                </span>
+            <section aria-labelledby="section-e-heading" className="border-t border-[#d4e0e8] pt-8 sm:pt-10">
+              <div>
                 <h2
                   id="section-e-heading"
                   className="text-balance text-2xl font-extrabold tracking-tight text-[#102b50] sm:text-3xl"
