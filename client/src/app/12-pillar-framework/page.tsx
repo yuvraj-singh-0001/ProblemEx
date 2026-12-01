@@ -156,7 +156,7 @@ function MobilePillarInfographic({
   subPillars: PillarInfographicProps["subPillars"];
   theme: PillarTheme;
 }) {
-  const displayTitle = title.replace(/^Pillar \d+\.\s*/, "");
+  const displayTitle = title.replace(/^Pillar\s+/, "");
 
   return (
     <section aria-label={displayTitle} className="mx-auto w-full max-w-2xl px-1 pb-5 pt-2 lg:hidden">
@@ -195,7 +195,7 @@ function MobilePillarInfographic({
 
 function PillarInfographic({ title, subPillars, index, delay = 0 }: PillarInfographicProps) {
   const theme = pillarThemes[index % pillarThemes.length];
-  const displayTitle = title.replace(/^Pillar \d+\.\s*/, "");
+  const displayTitle = title.replace(/^Pillar\s+/, "");
   const wideConnectorTargets = subPillars.length === 4
     ? [160, 430, 770, 1040]
     : subPillars.length === 5
@@ -242,8 +242,7 @@ function PillarInfographic({ title, subPillars, index, delay = 0 }: PillarInfogr
 
         <div className={`relative z-10 mx-auto -mt-1 grid w-full min-w-0 grid-cols-1 justify-center gap-x-4 gap-y-10 px-2 sm:max-w-4xl sm:px-3 lg:gap-x-5 ${subPillars.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2"} ${subPillars.length === 4 ? "xl:grid-cols-4" : ""} ${subPillars.length === 5 ? "xl:grid-cols-5" : ""}`}>
           {subPillars.map((subPillar, subIndex) => {
-            const subNumber = String(subIndex + 1).padStart(2, "0");
-            const subTitle = subPillar.title.replace(/^\d+(?:\.\d+)+\s*/, "");
+            const subTitle = subPillar.title;
             const connectsFromPreviousRow = subIndex >= 1;
             const connectorClasses = connectsFromPreviousRow
               ? "before:absolute before:-top-10 before:left-1/2 before:z-0 before:block before:h-10 before:w-px before:-translate-x-1/2 before:bg-[color:var(--pillar-accent)] before:content-['']"
@@ -263,7 +262,6 @@ function PillarInfographic({ title, subPillars, index, delay = 0 }: PillarInfogr
                   </div>
                   <h4 className="mx-auto w-full max-w-xs break-words text-pretty text-xs font-bold leading-snug sm:text-sm sm:leading-5">{subTitle}</h4>
                   {subPillar.detail && <p className="mt-2 text-xs leading-5 text-white/95 sm:text-sm">{subPillar.detail}</p>}
-                  <span aria-hidden="true" className="mt-auto pt-5 text-4xl font-black tracking-tight text-white/75 sm:text-5xl">{subNumber}</span>
                 </article>
               </div>
             );
