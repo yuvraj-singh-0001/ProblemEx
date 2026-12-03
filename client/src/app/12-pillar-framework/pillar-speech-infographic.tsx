@@ -82,7 +82,7 @@ const pillarColorThemes: PillarColorTheme[] = [
       { bg: "#6587d1", text: "#ffffff" },
     ],
   },
-  // Pillar 8: Government & Public Services (Exact palette from piller8)
+  // Pillar 8: Government & Public Services
   {
     topBg: "#f58e6b",
     connector: "#59bec1",
