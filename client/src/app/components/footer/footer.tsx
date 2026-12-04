@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { ReactNode } from "react";
+import { studentPillars } from "@/app/12-pillar-framework/pillar-data";
 
 const COPYRIGHT_YEAR = 2026;
 
@@ -21,6 +22,11 @@ const moreLinks = [
   { label: "For Schools", href: "/advantages-of-problemex-for-schools" },
   { label: "Get in Touch", href: "/get-in-touch" },
 ];
+
+const pillarLinks = studentPillars.map((pillar, index) => ({
+  label: pillar.title.replace(/^Pillar\s+/, ""),
+  href: `/12-pillar-framework/student-framework/pillar-${index + 1}`,
+}));
 
 const socialLinks = [
   { name: "Facebook", href: "https://www.facebook.com/thetruetopper/" },
@@ -111,6 +117,13 @@ export default function Footer() {
             </ul>
           </div>
         </div>
+
+        <nav aria-label="ProblemEx pillars" className="mt-10 border-t border-white/15 pt-7">
+          <h2 className="text-sm font-bold uppercase tracking-[0.16em] text-white">The 12 Pillars</h2>
+          <ul className="mt-4 grid gap-x-8 gap-y-1 sm:grid-cols-2 lg:grid-cols-4">
+            {pillarLinks.map((pillar) => <FooterLink key={pillar.href} href={pillar.href}>{pillar.label}</FooterLink>)}
+          </ul>
+        </nav>
 
         <div className="mt-10 flex flex-col gap-3 border-t border-white/15 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
           <p>© {COPYRIGHT_YEAR} ProblemEx by The True Topper. All rights reserved.</p>
