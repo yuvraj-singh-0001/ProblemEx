@@ -176,10 +176,9 @@ function SectionContent() {
       <ScrollReveal>
         <section>
           <h2 className={sectionHeading}>The ProblemEx Pillars and Sub-Pillars</h2>
-          <div className="mx-auto mt-8 flex w-full max-w-2xl flex-col items-center rounded-2xl border border-[#d5e6df] bg-gradient-to-br from-white via-[#f5faf7] to-[#eaf4ef] px-5 py-6 text-center shadow-[0_12px_28px_rgba(16,43,80,0.08)] sm:mt-10 sm:rounded-3xl sm:px-8 sm:py-8">
-            <span aria-hidden="true" className="mb-4 h-1.5 w-14 rounded-full bg-gradient-to-r from-[#159497] to-[#159447]" />
+          <div className="mx-auto mt-8 w-full max-w-2xl px-4 text-center sm:mt-10">
             <h3 className="text-2xl font-extrabold tracking-tight text-[#102b50] sm:text-3xl">1. Student Framework</h3>
-            <p className="mt-3 text-base font-semibold text-[#147b4b] sm:text-lg">
+            <p className="mt-2 text-base font-semibold text-[#147b4b] sm:text-lg">
               Nomenclature of 12 SKQ Pillars and 30 Sub-Pillars
             </p>
           </div>

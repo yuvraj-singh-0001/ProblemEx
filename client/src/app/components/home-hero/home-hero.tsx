@@ -7,16 +7,16 @@ import { useEffect, useRef, useState } from "react";
 const problemSections = [
   "What Is the Problem?", "The Consequences of the Problem", "The Solution: ProblemEx",
   "What ProblemEx Is Not", "The Core Philosophy of ProblemEx", "The 12-Pillar Framework",
-  "The ProblemEx Learning Approach and Methodologies", "The Outcomes and Benefits",
-  "How ProblemEx Is Different", "The Structure and Delivery of ProblemEx",
-  "The Advantages of ProblemEx for Schools", "ProblemEx for Educational Institutions",
+  "ProblemEx for Educational Institutions", "The ProblemEx Learning Approach and Methodologies",
+  "The Outcomes and Benefits", "How ProblemEx Is Different",
+  "The Structure and Delivery of ProblemEx", "The Advantages of ProblemEx for Schools",
 ];
 const problemSectionSlugs = [
   "problem", "consequences-of-the-problem", "solution", "what-problemex-is-not",
   "core-philosophy-of-problemex", "12-pillar-framework",
-  "problemex-learning-approach-and-methodologies", "outcomes-and-benefits",
-  "how-problemex-is-different", "structure-and-delivery-of-problemex",
-  "advantages-of-problemex-for-schools", "problemex-for-educational-institutions",
+  "problemex-for-educational-institutions", "problemex-learning-approach-and-methodologies",
+  "outcomes-and-benefits", "how-problemex-is-different",
+  "structure-and-delivery-of-problemex", "advantages-of-problemex-for-schools",
 ];
 const getProblemSectionPath = (slug: string) => slug === "problem" ? "/problem" : `/${slug}`;
 const introLines = [

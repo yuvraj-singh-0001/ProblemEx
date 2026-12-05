@@ -333,9 +333,9 @@ function SpeechBubbleCard({
           }`}
           style={{ color: palette.text }}
         >
-          <h4 className="text-pretty text-[16px] font-bold leading-[1.3] sm:text-[17px] md:text-[16.5px] lg:text-[17.5px] xl:text-[19px] 2xl:text-[20px]">
+          <h3 className="text-pretty text-[16px] font-bold leading-[1.3] sm:text-[17px] md:text-[16.5px] lg:text-[17.5px] xl:text-[19px] 2xl:text-[20px]">
             {item.title}
-          </h4>
+          </h3>
           {item.detail && (
             <p className="mt-1 text-xs leading-snug opacity-90 sm:text-sm">{item.detail}</p>
           )}
@@ -415,12 +415,14 @@ export default function PillarSpeechInfographic({
   index,
   frameworkSlug,
   pillarNumber,
+  showPillarTitle = true,
 }: {
   title: string;
   subPillars: SubPillarItem[];
   index: number;
   frameworkSlug: string;
   pillarNumber: number;
+  showPillarTitle?: boolean;
 }) {
   const theme = pillarColorThemes[index % pillarColorThemes.length];
   const displayTitle = title.replace(/^Pillar\s+/, "");
@@ -440,7 +442,7 @@ export default function PillarSpeechInfographic({
       className="mx-auto w-full px-0 py-2"
     >
       {/* Top Parent Pillar Pill */}
-      <div className="flex justify-center">
+      {showPillarTitle && <div className="flex justify-center">
         <div
           className="relative z-10 w-full max-w-[26rem] rounded-full px-7 py-4 text-center text-white shadow-[0_10px_24px_rgba(16,43,80,0.12)] sm:max-w-[30rem] sm:px-9 lg:max-w-[27rem] xl:max-w-[31rem] xl:px-10 xl:py-5"
           style={{ backgroundColor: theme.topBg }}
@@ -449,7 +451,7 @@ export default function PillarSpeechInfographic({
             {displayTitle}
           </h3>
         </div>
-      </div>
+      </div>}
 
       {/* ================================================== */}
       {/* Mobile Layout (< md): Full-Width Speech-Bubble Pills */}
